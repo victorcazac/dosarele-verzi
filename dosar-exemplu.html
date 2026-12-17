@@ -25,6 +25,11 @@ a{color:#3b3f9e}a:hover{color:#18202b}
 .red{color:#b4232a;font-weight:700}
 .vid{display:inline-flex;align-items:center;gap:6px;background:#15191f;color:#fff!important;text-decoration:none;font-weight:700;font-size:14px;padding:6px 10px;white-space:nowrap}
 .vid:hover{background:#1f5a3d}
+.files{display:flex;flex-direction:column;gap:6px}
+.file{display:inline-flex;align-items:center;gap:8px;border:1px solid #d8d3c8;background:#fff;padding:6px 10px;font-size:14px;font-weight:600;color:#15191f;text-decoration:none;margin:4px 0;vertical-align:middle}
+.file small{display:block;font-weight:400;font-size:12px;color:#5b6370}
+a.file:hover{border-color:#1f5a3d;color:#1f5a3d}
+.file.locked{background:#eeebe4;color:#5b6370;border-style:dashed}
 </style>
 
 <script src="support.js"></script>
@@ -226,15 +231,12 @@ a{color:#3b3f9e}a:hover{color:#18202b}
 
 <section class="sec">
 <h2>Contribuții anonime</h2>
-<p class="sub">Ce au trimis oamenii prin formular și ce s-a întâmplat cu fiecare.</p>
+<p class="sub">Ce au trimis oamenii prin formular, cu fișierele lor și ce am găsit la verificare. Fișierele unei contribuții neverificate rămân ascunse până la verificare.</p>
 <table class="t">
-<thead><tr><th>Primit</th><th>Ce</th><th>Stare</th><th>Rezultat</th></tr></thead>
-<tbody>
-<tr><td>08.2026</td><td>Fotografii cu depozitul VerdeCiclu, gol</td><td><span class="tag c">Confirmat</span></td><td>Coincide cu actul de control din 03.2024. Folosit în „Acte semnate”.</td></tr>
-<tr><td>08.2026</td><td>Apartament în București</td><td><span class="tag i">Infirmat</span></td><td>Nimic în cartea funciară.</td></tr>
-<tr><td>10.2026</td><td>Mercedes GLE la sediu</td><td><span class="tag v">Neverificat</span></td><td>Cerere la registrul transporturilor, trimisă.</td></tr>
-</tbody>
+<thead><tr><th>Primit</th><th>Ce</th><th>Materiale trimise</th><th>Stare</th><th>Rezultatul verificării</th></tr></thead>
+<tbody><tr><td>08.2026</td><td>Fotografii cu depozitul VerdeCiclu, gol, din drumul public</td><td><div class="files"><a href="#" class="file" title="Exemplu: în dosarul real deschide fișierul"><svg width="16" height="16" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="3" width="20" height="16" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="7" cy="9" r="2" fill="currentColor"/><path d="M1 17l6-6 4 4 3-3 7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>depozit_1.jpg<small>08.2026, metadate șterse</small></span></a><a href="#" class="file" title="Exemplu: în dosarul real deschide fișierul"><svg width="16" height="16" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="3" width="20" height="16" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="7" cy="9" r="2" fill="currentColor"/><path d="M1 17l6-6 4 4 3-3 7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>depozit_2.jpg<small>08.2026</small></span></a><a href="#" class="file" title="Exemplu: în dosarul real deschide fișierul"><svg width="16" height="16" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="3" width="20" height="16" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="7" cy="9" r="2" fill="currentColor"/><path d="M1 17l6-6 4 4 3-3 7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>depozit_3.jpg<small>08.2026</small></span></a></div></td><td><span class="tag c">Confirmat</span></td><td>Coincide cu actul de control din 03.2024 <a href="#" class="file" title="Exemplu: în dosarul real deschide fișierul"><svg width="16" height="18" viewBox="0 0 22 26" aria-hidden="true"><path d="M2 1h12l6 6v18H2z" fill="#fff" stroke="currentColor" stroke-width="1.6"/><rect x="0" y="13" width="16" height="8" fill="#b4232a"/></svg><span>act_control_03-2024.pdf<small>sursa oficială</small></span></a> Folosit în „Acte semnate”.</td></tr><tr><td>08.2026</td><td>Apartament în București</td><td><div class="files"><a href="#" class="file" title="Exemplu: în dosarul real deschide fișierul"><svg width="16" height="16" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="3" width="20" height="16" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="7" cy="9" r="2" fill="currentColor"/><path d="M1 17l6-6 4 4 3-3 7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>anunt_captura.png<small>captură trimisă</small></span></a></div></td><td><span class="tag i">Infirmat</span></td><td>Nimic în cartea funciară <a href="#" class="file" title="Exemplu: în dosarul real deschide fișierul"><svg width="16" height="18" viewBox="0 0 22 26" aria-hidden="true"><path d="M2 1h12l6 6v18H2z" fill="#fff" stroke="currentColor" stroke-width="1.6"/><rect x="0" y="13" width="16" height="8" fill="#b4232a"/></svg><span>raspuns_cadastru.pdf<small>răspuns oficial, 09.2026</small></span></a></td></tr><tr><td>10.2026</td><td>Mercedes GLE la sediul agenției</td><td><div class="files"><span class="file locked" title="Vizibil după verificare"><svg width="14" height="16" viewBox="0 0 14 16" aria-hidden="true"><rect x="1" y="7" width="12" height="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 7V4.5a3 3 0 0 1 6 0V7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>3 fotografii<small>vizibile după verificare</small></span></span></div></td><td><span class="tag v">Neverificat</span></td><td>Cerere la registrul transporturilor <a href="#" class="file" title="Exemplu: în dosarul real deschide fișierul"><svg width="16" height="18" viewBox="0 0 22 26" aria-hidden="true"><path d="M2 1h12l6 6v18H2z" fill="#fff" stroke="currentColor" stroke-width="1.6"/><rect x="0" y="13" width="16" height="8" fill="#b4232a"/></svg><span>cerere_registru.pdf<small>trimisă 25.10.2026</small></span></a></td></tr></tbody>
 </table>
+<p class="note">Din fiecare fișier se șterg metadatele (locația, aparatul) înainte de publicare. Fețele și numerele de mașină ale altor persoane se blurează.</p>
 </section>
 
 <section class="sec">
