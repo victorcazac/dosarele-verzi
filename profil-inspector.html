@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<title>Șablon profil inspector - Dosarele Verzi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>x-dc{display:none}</style>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f5f3ee}
+a{color:#3b3f9e}a:hover{color:#18202b}
+</style>
+
+<script src="support.js"></script>
+<style>@media (max-width:760px){[style*="grid-template-columns"]{grid-template-columns:1fr !important}table{display:block;overflow-x:auto}h1{font-size:34px !important}}</style>
+</head>
+<body>
+<x-dc></x-dc>
+<template id="dc-root"><div style="background:#f2c94c;color:#18202b;padding:10px 24px;font:600 15px Onest,Arial,sans-serif;text-align:center">Prototip. Structura instituțiilor e cea reală din 2026; profilurile sunt goale sau fictive. Nimic de aici nu e o acuzație.</div>
+
+<div style="font-family: 'Onest', Arial, sans-serif; color: #18202b; background: #f5f3ee; min-height: 100vh">
+
+<nav style="background: #18202b; color: #fff; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center">
+<a href="index.html" style="color: #fff; font-family: 'Onest', Arial, sans-serif; font-weight: 700; font-size: 20px; text-decoration: none; margin-right: auto">Dosarele Verzi</a>
+<a href="index.html" style="color: #fff; font-size: 15px">Statistici</a>
+<a href="organigrama.html" style="color: #fff; font-size: 15px">Organigrama</a>
+<a href="profil-ministru.html" style="color: #fff; font-size: 15px; font-weight: 700">Profiluri</a>
+<a href="dosar-exemplu.html" style="color: #fff; font-size: 15px">Exemplu de dosar</a>
+<a href="trimite.html" style="color: #18202b; background: #f2c94c; padding: 10px 16px; font-weight: 700; font-size: 15px; text-decoration: none">Trimite dovezi</a>
+</nav>
+
+<header style="background: #fff; border-bottom: 1px solid #d9d5cc">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<div style="flex: 999 1 480px; min-width: 0">
+<p style="margin: 0; font-size: 14px"><a href="organigrama.html">Organigrama</a> › Inspectoratul pentru Protecția Mediului › Inspectori</p>
+<h1 style="margin: 8px 0 0; font-family: 'Onest', Arial, sans-serif; font-size: 44px; line-height: 1.05">[Nume Prenume]</h1>
+<p style="margin: 8px 0 0; font-size: 18px">Inspector principal, Direcția control gestionare deșeuri și substanțe chimice · din [an]</p>
+</div>
+<div style="flex: 1 1 280px; background: #f6d6d6; border-left: 6px solid #b4232a; padding: 12px 14px"><b>Nepotriviri documentate</b><br><span style="font-size: 14px">[nr] nepotriviri; răspuns primit la [data]</span></div>
+</div>
+</header>
+
+<main style="max-width: 1200px; margin: 0 auto; padding: 24px">
+
+<section style="background: #dde0f5; padding: 18px 20px; margin-bottom: 24px; font-size: 15px; line-height: 1.55">
+<b>Regulă pentru funcționarii care nu sunt demnitari:</b> afișăm funcția, actele și controalele în care apare numele lor și analiza declarațiilor ANI. Legăturile neconfirmate nu se publică pentru ei, rămân în lucru până apare un document. Nimic din viața privată.
+</section>
+
+<section style="background: #fff; border: 1px solid #d9d5cc; padding: 24px; margin-bottom: 24px">
+<h2 style="margin: 0 0 4px; font-family: 'Onest', Arial, sans-serif; font-size: 28px">Controalele lui, pe companii</h2>
+<p style="margin: 0 0 16px; font-size: 15px; color: #4a5260">Din actele de control și rapoartele publice ale IPM. Cum au fost tratate companii din același domeniu.</p>
+<div style="overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; font-size: 15px; min-width: 760px">
+<thead><tr style="text-align: left; border-bottom: 2px solid #18202b"><th style="padding: 8px">Companie</th><th style="padding: 8px">Controale</th><th style="padding: 8px">Încălcări constatate</th><th style="padding: 8px">Amenzi</th><th style="padding: 8px">Durata medie</th><th style="padding: 8px">Sursa</th></tr></thead>
+<tbody>
+<template data-for="{{ctrl}}" data-as="c">
+<tr style="border-bottom: 1px solid #eeebe4"><td style="padding: 8px; font-weight: 700">{{c.f}}</td><td style="padding: 8px">{{c.n}}</td><td style="padding: 8px">{{c.inc}}</td><td style="padding: 8px">{{c.am}}</td><td style="padding: 8px">{{c.d}}</td><td style="padding: 8px"><a href="#surse">act de control</a></td></tr>
+</template>
+</tbody>
+</table>
+</div>
+<p style="margin: 10px 0 0; font-size: 13px; color: #4a5260">Exemplu de afișare. Compararea se face doar între companii cu activitate și risc asemănătoare.</p>
+</section>
+
+<section style="background: #fff; border: 1px solid #d9d5cc; padding: 24px; margin-bottom: 24px">
+<h2 style="margin: 0 0 4px; font-family: 'Onest', Arial, sans-serif; font-size: 28px">Acte semnate</h2>
+<p style="margin: 0 0 14px; font-size: 15px; color: #4a5260">Actele de control, procesele-verbale și prescripțiile în care apare numele inspectorului, cu ce a constatat la fiecare companie. Fiecare are copia PDF, cu datele personale ale altor persoane acoperite.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px">
+<button style="font: inherit; font-size: 14px; padding: 8px 12px; border: 1px solid #18202b; background: #18202b; color: #fff">Toate ([n])</button>
+<button style="font: inherit; font-size: 14px; padding: 8px 12px; border: 1px solid #18202b; background: #fff">Semnate</button>
+<button style="font: inherit; font-size: 14px; padding: 8px 12px; border: 1px solid #18202b; background: #fff">Executor</button>
+<button style="font: inherit; font-size: 14px; padding: 8px 12px; border: 1px solid #18202b; background: #fff">Controale</button>
+<button style="font: inherit; font-size: 14px; padding: 8px 12px; border: 1px solid #18202b; background: #fff">Aprobări și autorizații</button>
+</div>
+<div style="overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; font-size: 15px; min-width: 900px">
+<thead><tr style="text-align: left; border-bottom: 2px solid #18202b"><th style="padding: 8px">Data</th><th style="padding: 8px">Act</th><th style="padding: 8px">Rolul persoanei</th><th style="padding: 8px">Companie / subiect</th><th style="padding: 8px">Ce s-a constatat sau decis</th><th style="padding: 8px">Copie</th></tr></thead>
+<tbody>
+<template data-for="{{acte}}" data-as="a">
+<tr style="border-bottom: 1px solid #eeebe4"><td style="padding: 8px">{{a.data}}</td><td style="padding: 8px"><b>{{a.act}}</b></td><td style="padding: 8px">{{a.rol}}</td><td style="padding: 8px">{{a.firma}}</td><td style="padding: 8px">{{a.ce}}</td><td style="padding: 8px"><a href="#surse">PDF</a></td></tr>
+</template>
+</tbody>
+</table>
+</div>
+<p style="margin: 10px 0 0; font-size: 13px; color: #4a5260">Sursa actelor: site-urile instituțiilor, Registrul de stat al controalelor, răspunsuri la cereri de acces la informație, dosare publice. Exemplu de afișare.</p>
+</section>
+<section style="background: #fff; border: 1px solid #d9d5cc; padding: 24px; margin-bottom: 24px">
+<h2 style="margin: 0 0 4px; font-family: 'Onest', Arial, sans-serif; font-size: 28px">Analiza declarațiilor de avere</h2>
+<p style="margin: 0 0 14px; font-size: 15px; color: #4a5260">Venituri declarate pe ani față de bunurile dobândite, creditele și economiile. Diferența de explicat apare doar când bunurile depășesc veniturile și creditele cumulate.</p>
+<div style="overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; font-size: 15px; min-width: 760px">
+<thead><tr style="text-align: left; border-bottom: 2px solid #18202b"><th style="padding: 8px">An</th><th style="padding: 8px">Venituri familie</th><th style="padding: 8px">Credite noi</th><th style="padding: 8px">Bunuri dobândite</th><th style="padding: 8px">Diferență de explicat</th><th style="padding: 8px">Declarația</th></tr></thead>
+<tbody>
+<tr style="border-bottom: 1px solid #eeebe4"><td style="padding: 8px">[an]</td><td style="padding: 8px">[suma]</td><td style="padding: 8px">[suma]</td><td style="padding: 8px">[bun], [suma]</td><td style="padding: 8px">0</td><td style="padding: 8px"><a href="#surse">PDF</a></td></tr>
+<tr style="border-bottom: 1px solid #eeebe4"><td style="padding: 8px">[an]</td><td style="padding: 8px">[suma]</td><td style="padding: 8px">0</td><td style="padding: 8px">[mașină], [suma]</td><td style="padding: 8px; color: #b4232a; font-weight: 700">[suma]</td><td style="padding: 8px"><a href="#surse">PDF</a></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section style="background: #fff; border: 1px solid #d9d5cc; padding: 24px; margin-bottom: 24px">
+<h2 style="margin: 0 0 12px; font-family: 'Onest', Arial, sans-serif; font-size: 28px">Nepotriviri documentate</h2>
+<template data-for="{{nep}}" data-as="x">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding: 14px 0; border-bottom: 1px solid #eeebe4">
+<div><p style="margin: 0; font-size: 13px; font-weight: 700; color: #3b3f9e">CE ARATĂ DOCUMENTELE</p><p style="margin: 4px 0 0; font-size: 15px">{{x.fapt}}</p></div>
+<div><p style="margin: 0; font-size: 13px; font-weight: 700; color: #8a5300">ÎNTREBAREA</p><p style="margin: 4px 0 0; font-size: 15px">{{x.intrebare}}</p></div>
+</div>
+</template>
+</section>
+
+<section style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding-bottom: 32px">
+<div style="background: #fff; border: 1px solid #d9d5cc; padding: 24px">
+<h2 style="margin: 0 0 10px; font-family: 'Onest', Arial, sans-serif; font-size: 28px">Răspunsul persoanei</h2>
+<p style="margin: 0; font-size: 15px; font-style: italic">„[Textul integral al răspunsului, primit la [data].]”</p>
+</div>
+<div id="surse" style="background: #fff; border: 1px solid #d9d5cc; padding: 24px">
+<h2 style="margin: 0 0 10px; font-family: 'Onest', Arial, sans-serif; font-size: 28px">Surse și istoric</h2>
+<ul style="margin: 0; padding-left: 22px; font-size: 15px; line-height: 1.6">
+<li>Declarații ANI [ani]</li>
+<li>Acte de control IPM [numere, date]</li>
+<li>[data] · Profil creat · [data] · Răspuns publicat</li>
+</ul>
+</div>
+</section>
+
+</main>
+</div>
+</template>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2100}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+acte: [
+{ data: '[zz.ll.aaaa]', act: 'Act de control nr. [n]', rol: 'Inspector, membru în echipă', firma: '[Companie A]', ce: 'Depozitare neautorizată de deșeuri; prescripție; amendă [suma]' },
+{ data: '[zz.ll.aaaa]', act: 'Act de control nr. [n]', rol: 'Conducătorul echipei', firma: '[Companie B]', ce: 'Fără încălcări constatate' },
+{ data: '[zz.ll.aaaa]', act: 'Proces-verbal nr. [n]', rol: 'Agent constatator', firma: '[Companie C]', ce: 'Contravenție art. [n] Cod contravențional; [suma]' },
+{ data: '[zz.ll.aaaa]', act: 'Notă informativă nr. [n]', rol: 'Executor', firma: '[Companie A]', ce: 'Verificarea executării prescripției: „executată”' }
+],
+ctrl: [
+{ f: '[Companie A]', n: '[n]', inc: '[n]', am: '[suma]', d: '[n] zile' },
+{ f: '[Companie B]', n: '[n]', inc: '0', am: '0', d: '[n] ore' },
+{ f: '[Companie C]', n: '[n]', inc: '[n]', am: '[suma]', d: '[n] zile' },
+{ f: '[Companie D]', n: '[n]', inc: '0', am: '0', d: '[n] ore' }
+],
+nep: [
+{ fapt: 'Declarația [an]: [bun] dobândit cu [suma], la venituri anuale declarate de [suma].', intrebare: 'Din ce surse a fost plătit [bunul]? Trimisă la [data].' },
+{ fapt: 'Valoarea declarată a mașinii [model, an]: [suma]; mediana pieței: [suma] ([n] anunțuri).', intrebare: 'Cum a fost stabilit prețul? Trimisă la [data].' }
+]
+};
+}
+}
+</script>
+</body>
+</html>
