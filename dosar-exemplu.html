@@ -25,14 +25,15 @@ a{color:#0e4d3a}a:hover{color:#0f1a17}
 .red{color:#b4232a;font-weight:700}
 .vid{display:inline-flex;align-items:center;gap:6px;background:#0f1a17;color:#fff!important;text-decoration:none;font-weight:700;font-size:14px;padding:6px 10px;white-space:nowrap}
 .vid:hover{background:#0e4d3a}
-.bal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.bal{display:grid;grid-template-columns:1fr;gap:16px}
 .bal-col{background:#fff;padding:22px 24px;border-top:4px solid}
 .bal-plus{border-color:#0e4d3a}
 .bal-minus{border-color:#b4232a}
 .bal-col h3{margin:0 0 12px;font-size:19px;display:flex;align-items:center;gap:10px}
 .bal-plus h3::before{content:"+";background:#0e4d3a;color:#fff;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;font-weight:800}
 .bal-minus h3::before{content:"?";background:#b4232a;color:#fff;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;font-weight:800}
-.bal-col ul{margin:0;padding-left:18px;font-size:15.5px;line-height:1.6;color:#0f1a17}
+.bal-col ul{margin:0;padding-left:18px;font-size:16px;line-height:1.6;color:#0f1a17}
+.bal-col li{break-inside:avoid}
 .bal-col li{margin-bottom:8px}
 .files{display:flex;flex-direction:column;gap:6px}
 .file{display:inline-flex;align-items:center;gap:8px;border:1px solid #d3dcd7;background:#fff;padding:6px 10px;font-size:14px;font-weight:600;color:#0f1a17;text-decoration:none;margin:4px 0;vertical-align:middle}
@@ -94,7 +95,7 @@ a.file:hover{border-color:#0e4d3a;color:#0e4d3a}
 
 <section style="background: #0f1a17; color: #fff; padding: 24px; margin-bottom: 24px">
 <h2 style="margin: 0 0 6px; font-size: 28px">Pe scurt</h2>
-<p style="margin: 0 0 18px; font-size: 15px">Și ce a făcut bine, și ce ridică întrebări. Aceleași reguli pentru ambele coloane: fiecare afirmație are document și etichetă.</p>
+<p style="margin: 0 0 18px; font-size: 15px">Și ce a făcut bine, și ce ridică întrebări. Aceleași reguli pentru ambele părți: fiecare afirmație are document și etichetă.</p>
 <div class="bal">
 <div class="bal-col bal-plus">
 <h3>Ce a făcut bine</h3>

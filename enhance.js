@@ -17,6 +17,8 @@ window.dvEnhance=function(){
     var k=['c','d','n','i','v'].find(function(x){return t.classList.contains(x)});
     if(k)t.insertAdjacentHTML('afterbegin',I[k]);
   });
+  document.querySelectorAll('table').forEach(function(t){var hd=[].map.call(t.querySelectorAll('thead th'),function(x){return x.textContent});
+    t.querySelectorAll('tbody tr').forEach(function(r){[].forEach.call(r.children,function(td,i){if(hd[i])td.setAttribute('data-l',hd[i])})})});
   var hs=document.querySelectorAll('main>section>h2');
   if(hs.length>4&&!document.querySelector('.dv-toc')){var toc=document.createElement('aside');toc.className='dv-toc';toc.innerHTML='<b>În acest dosar</b>';
     hs.forEach(function(h,i){var sec=h.parentNode;if(!sec.id)sec.id='s'+i;var a=document.createElement('a');a.href='#'+sec.id;a.textContent=h.textContent;toc.appendChild(a)});
@@ -24,7 +26,7 @@ window.dvEnhance=function(){
     var links=toc.querySelectorAll('a');
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-30% 0px -60% 0px'});
     hs.forEach(function(h){io.observe(h.parentNode)});
-    var hd=document.querySelector('header');var chk=function(){toc.classList.toggle('show',!hd||hd.getBoundingClientRect().bottom<40)};window.addEventListener('scroll',chk,{passive:true});chk();}
+    var hd=document.querySelector('header');var chk=function(){toc.classList.toggle('show',!hd||hd.getBoundingClientRect().bottom<40)};window.addEventListener('scroll',chk,{passive:true});window.addEventListener('load',chk);window.addEventListener('resize',chk);setTimeout(chk,300);}
   var s=document.getElementById('surse');
   if(s){var ul=s.querySelector('ul');if(ul&&!ul.classList.contains('doc-list')){ul.classList.add('doc-list');
     ul.querySelectorAll('li').forEach(function(li){var t=li.textContent,ic=/Registrul/.test(t)?I.reg:(/anun|fotograf/i.test(t)?I.img:I.pdf);
