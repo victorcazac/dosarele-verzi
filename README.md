@@ -7,3 +7,5 @@ declarații de avere, acte semnate, controale pe companii, promisiuni publice ș
 - Structura instituțiilor (Ministerul Mediului, Agenția de Mediu, IPM) e cea din actele publice din 2026.
 - Profilurile de șablon sunt goale; „Exemplu de dosar” e un personaj fictiv.
 - Formularul de trimitere nu trimite încă nimic.
+
+Structura declarațiilor pe ani (originale pe emitent, categorii, note de subsol, funcții încheiate tăiate) continuă ideea proiectului avere.md al Asociației ADEPT (2014-2018).
