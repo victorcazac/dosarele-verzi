@@ -29,7 +29,7 @@
     var tpl=document.getElementById('dc-root').content;
     var sc=document.querySelector('script[data-dc-script]'),comp=null;
     function render(){var vals=comp?comp.renderVals():{};var frag=document.createDocumentFragment();
-      tpl.childNodes.forEach(function(c){proc(c,vals,frag)});x.innerHTML='';x.appendChild(frag)}
+      tpl.childNodes.forEach(function(c){proc(c,vals,frag)});x.innerHTML='';x.appendChild(frag);if(window.dvEnhance)window.dvEnhance()}
     if(sc){try{var C=Function('DCLogic',sc.textContent+';return Component;')(DCLogic);comp=new C(render);comp._r=render}catch(e){console.error(e)}}
     render();x.style.display='block';
   });
