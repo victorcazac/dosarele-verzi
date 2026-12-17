@@ -25,6 +25,15 @@ a{color:#3b3f9e}a:hover{color:#18202b}
 .red{color:#b4232a;font-weight:700}
 .vid{display:inline-flex;align-items:center;gap:6px;background:#15191f;color:#fff!important;text-decoration:none;font-weight:700;font-size:14px;padding:6px 10px;white-space:nowrap}
 .vid:hover{background:#1f5a3d}
+.bal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.bal-col{background:#fff;padding:22px 24px;border-top:4px solid}
+.bal-plus{border-color:#1f5a3d}
+.bal-minus{border-color:#b4232a}
+.bal-col h3{margin:0 0 12px;font-size:19px;display:flex;align-items:center;gap:10px}
+.bal-plus h3::before{content:"+";background:#1f5a3d;color:#fff;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;font-weight:800}
+.bal-minus h3::before{content:"?";background:#b4232a;color:#fff;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;font-weight:800}
+.bal-col ul{margin:0;padding-left:18px;font-size:15.5px;line-height:1.6;color:#15191f}
+.bal-col li{margin-bottom:8px}
 .files{display:flex;flex-direction:column;gap:6px}
 .file{display:inline-flex;align-items:center;gap:8px;border:1px solid #d8d3c8;background:#fff;padding:6px 10px;font-size:14px;font-weight:600;color:#15191f;text-decoration:none;margin:4px 0;vertical-align:middle}
 .file small{display:block;font-weight:400;font-size:12px;color:#5b6370}
@@ -84,14 +93,30 @@ a.file:hover{border-color:#1f5a3d;color:#1f5a3d}
 </section>
 
 <section style="background: #18202b; color: #fff; padding: 24px; margin-bottom: 24px">
-<h2 style="margin: 0 0 10px; font-size: 28px">Pe scurt</h2>
-<ul style="margin: 0; padding-left: 22px; font-size: 16px; line-height: 1.7">
-<li>A condus 4 ani asociația firmelor de reciclare, apoi a ajuns șeful agenției care le aprobă rapoartele. <span class="tag c">Confirmat</span></li>
-<li>A semnat aprobarea țintelor de colectare pentru „VerdeCiclu” SRL trei ani la rând, deși inspecția a constatat lipsa depozitului declarat. <span class="tag c">Confirmat</span></li>
-<li>Soția a devenit asociată la „EcoArc Logistic” SRL în 2024. Firma transportă deșeuri pentru „VerdeCiclu”. <span class="tag c">Confirmat</span></li>
-<li>Familia a cumpărat în 2024 o casă și o mașină cu 612.000 lei peste veniturile și creditele declarate. Explicația lui: o donație de la socri, nedeclarată atunci. <span class="tag d">Declarat</span></li>
-<li>Se spune că administratorul „VerdeCiclu” îi este cumnat. Nu avem document. Am întrebat. <span class="tag n">Neconfirmat</span></li>
+<h2 style="margin: 0 0 6px; font-size: 28px">Pe scurt</h2>
+<p style="margin: 0 0 18px; font-size: 15px">Și ce a făcut bine, și ce ridică întrebări. Aceleași reguli pentru ambele coloane: fiecare afirmație are document și etichetă.</p>
+<div class="bal">
+<div class="bal-col bal-plus">
+<h3>Ce a făcut bine</h3>
+<ul>
+<li>A pus online toate rapoartele firmelor, cum promisese la numire. <span class="tag c">Confirmat</span></li>
+<li>A lansat registrul electronic al deșeurilor periculoase în 11.2024. <span class="tag c">Confirmat</span></li>
+<li>A închis 3 depozite neautorizate în nord și a recuperat 1,4 mil. lei prejudiciu de mediu. <span class="tag c">Confirmat</span></li>
+<li>S-a opus în scris proiectului care reducea amenzile pentru depozitare ilegală; proiectul a fost retras. <span class="tag c">Confirmat</span></li>
+<li>A răspuns la 2 din 5 întrebări, iar răspunsurile sunt publicate integral, mai jos. <span class="tag c">Confirmat</span></li>
 </ul>
+</div>
+<div class="bal-col bal-minus">
+<h3>Ce ridică întrebări</h3>
+<ul>
+<li>A condus 4 ani asociația firmelor de reciclare, apoi a ajuns șeful agenției care le aprobă rapoartele. <span class="tag c">Confirmat</span></li>
+<li>A aprobat țintele „VerdeCiclu” trei ani la rând, deși inspecția nu a găsit depozitul declarat. <span class="tag c">Confirmat</span></li>
+<li>Soția e asociată la „EcoArc Logistic”, care transportă deșeuri pentru „VerdeCiclu”. <span class="tag c">Confirmat</span></li>
+<li>612.000 lei în bunuri peste venituri și credite; explicația lui e o donație nedeclarată. <span class="tag d">Declarat</span></li>
+<li>Este administratorul „VerdeCiclu” cumnatul lui? Fără document până acum. <span class="tag n">Neconfirmat</span></li>
+</ul>
+</div>
+</div>
 </section>
 
 <section class="sec">
