@@ -7,10 +7,10 @@
 <style>x-dc{display:none}</style>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#f5f3ee}
-a{color:#3b3f9e}a:hover{color:#18202b}
+body{margin:0;background:#f3f6f4}
+a{color:#0e4d3a}a:hover{color:#0f1a17}
 label{display:block;font-weight:700;font-size:15px;margin:18px 0 6px}
-input,select,textarea{font:inherit;font-size:16px;width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #9aa0ac;background:#fff;color:#18202b}
+input,select,textarea{font:inherit;font-size:16px;width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #9db0a7;background:#fff;color:#0f1a17}
 </style>
 
 <script src="support.js"></script>
@@ -20,17 +20,17 @@ input,select,textarea{font:inherit;font-size:16px;width:100%;box-sizing:border-b
 </head>
 <body>
 <x-dc></x-dc>
-<template id="dc-root"><div style="background:#f2c94c;color:#18202b;padding:10px 24px;font:600 15px Onest,Arial,sans-serif;text-align:center">Prototip. Structura instituțiilor e cea reală din 2026; profilurile sunt goale sau fictive. Nimic de aici nu e o acuzație.</div>
+<template id="dc-root"><div style="background:#fbecc8;color:#6b4100;padding:10px 24px;font:600 15px Onest,Arial,sans-serif;text-align:center">Prototip. Structura instituțiilor e cea reală din 2026; profilurile sunt goale sau fictive. Nimic de aici nu e o acuzație.</div>
 
-<div style="font-family: 'Onest', Arial, sans-serif; color: #18202b; background: #f5f3ee; min-height: 100vh">
+<div style="font-family: 'Onest', Arial, sans-serif; color: #0f1a17; background: #f3f6f4; min-height: 100vh">
 
-<nav style="background: #18202b; color: #fff; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center">
+<nav style="background: #0f1a17; color: #fff; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center">
 <a href="index.html" style="color: #fff; font-family: 'Onest', Arial, sans-serif; font-weight: 700; font-size: 20px; text-decoration: none; margin-right: auto">Dosarele Verzi</a>
 <a href="index.html" style="color: #fff; font-size: 15px">Statistici</a>
 <a href="organigrama.html" style="color: #fff; font-size: 15px">Organigrama</a>
 <a href="profil-ministru.html" style="color: #fff; font-size: 15px">Profiluri</a>
 <a href="dosar-exemplu.html" style="color: #fff; font-size: 15px">Exemplu de dosar</a>
-<a href="trimite.html" style="color: #18202b; background: #f2c94c; padding: 10px 16px; font-weight: 700; font-size: 15px; text-decoration: none">Trimite dovezi</a>
+<a href="trimite.html" style="color: #0f1a17; background: #9fd8b4; padding: 10px 16px; font-weight: 700; font-size: 15px; text-decoration: none">Trimite dovezi</a>
 </nav>
 
 <header style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 12px">
@@ -40,12 +40,12 @@ input,select,textarea{font:inherit;font-size:16px;width:100%;box-sizing:border-b
 
 <div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px 48px; display: flex; flex-wrap: wrap; gap: 32px">
 
-<section style="flex: 999 1 560px; min-width: 0; background: #fff; border: 1px solid #d9d5cc; padding: 28px">
+<section style="flex: 999 1 560px; min-width: 0; background: #fff; border: 1px solid #d3dcd7; padding: 28px">
 <template data-if="{{trimis}}">
-<div style="padding: 24px; background: #dde0f5">
+<div style="padding: 24px; background: #d7e8de">
 <h2 style="margin: 0; font-family: 'Onest', Arial, sans-serif; font-size: 28px">Nu s-a trimis nimic</h2>
 <p style="margin: 10px 0 0; font-size: 16px">Formularul e deocamdată un prototip: arată cum va funcționa, dar nu salvează și nu trimite fișiere. Va fi activat după lansare, cu ștergerea automată a metadatelor.</p>
-<button onClick="{{ reset }}" style="font: inherit; font-size: 15px; margin-top: 16px; padding: 12px 18px; border: 1px solid #18202b; background: #fff">Trimite altceva</button>
+<button onClick="{{ reset }}" style="font: inherit; font-size: 15px; margin-top: 16px; padding: 12px 18px; border: 1px solid #0f1a17; background: #fff">Trimite altceva</button>
 </div>
 </template>
 <template data-if="{{formular}}">
@@ -64,7 +64,7 @@ input,select,textarea{font:inherit;font-size:16px;width:100%;box-sizing:border-b
 <input id="contact" placeholder="Doar dacă vrei să te putem întreba ceva">
 <p style="margin: 18px 0 0; font-size: 15px"><input id="ok1" type="checkbox" style="width: auto; margin-right: 8px"><label for="ok1" style="display: inline; font-weight: 400">Materialul nu conține date despre copii, sănătate sau viața privată a cuiva</label></p>
 <p style="margin: 8px 0 0; font-size: 15px"><input id="ok2" type="checkbox" style="width: auto; margin-right: 8px"><label for="ok2" style="display: inline; font-weight: 400">Am obținut materialul legal sau știu că e public</label></p>
-<button type="submit" style="font: inherit; font-size: 17px; font-weight: 700; margin-top: 22px; padding: 14px 22px; border: 0; background: #18202b; color: #fff">Trimite pentru verificare</button>
+<button type="submit" style="font: inherit; font-size: 17px; font-weight: 700; margin-top: 22px; padding: 14px 22px; border: 0; background: #0f1a17; color: #fff">Trimite pentru verificare</button>
 </form>
 </template>
 </section>
@@ -80,10 +80,10 @@ input,select,textarea{font:inherit;font-size:16px;width:100%;box-sizing:border-b
 <h3 style="margin: 24px 0 10px; font-size: 18px">Cum apare pe site</h3>
 <div style="display: grid; gap: 8px; font-size: 15px">
 <div style="background: #f6e7c4; padding: 10px 12px"><b>Informație neverificată.</b> Material plauzibil, încă fără confirmare din surse oficiale. Doar pentru demnitari și conducători.</div>
-<div style="background: #dde0f5; padding: 10px 12px"><b>Confirmat.</b> Coincide cu un registru, un act oficial sau o a doua sursă independentă.</div>
-<div style="background: #eeebe4; padding: 10px 12px"><b>Infirmat.</b> Rămâne în istoric, cu explicația.</div>
+<div style="background: #d7e8de; padding: 10px 12px"><b>Confirmat.</b> Coincide cu un registru, un act oficial sau o a doua sursă independentă.</div>
+<div style="background: #e7ece9; padding: 10px 12px"><b>Infirmat.</b> Rămâne în istoric, cu explicația.</div>
 </div>
-<p style="margin: 20px 0 0; font-size: 14px; color: #4a5260">Pentru protecție: trimite de pe o rețea care nu e a serviciului, nu din contul personal, și verifică dacă documentul are semne care te pot identifica (număr de exemplar, nume în colț).</p>
+<p style="margin: 20px 0 0; font-size: 14px; color: #4b5a55">Pentru protecție: trimite de pe o rețea care nu e a serviciului, nu din contul personal, și verifică dacă documentul are semne care te pot identifica (număr de exemplar, nume în colț).</p>
 </aside>
 </div>
 
@@ -99,10 +99,10 @@ formular: !sent,
 trimite: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ sent: true }); },
 reset: () => this.setState({ sent: false }),
 pasi: [
-{ n: '1', c: '#18202b', t: 'Primit', d: 'Se șterg metadatele fișierelor. Nu păstrăm adresa IP.' },
-{ n: '2', c: '#18202b', t: 'Verificare', d: 'Căutăm confirmarea în registre, acte publice sau la o a doua sursă. Verificăm dacă documentul e autentic, nu cine l-a trimis.' },
+{ n: '1', c: '#0f1a17', t: 'Primit', d: 'Se șterg metadatele fișierelor. Nu păstrăm adresa IP.' },
+{ n: '2', c: '#0f1a17', t: 'Verificare', d: 'Căutăm confirmarea în registre, acte publice sau la o a doua sursă. Verificăm dacă documentul e autentic, nu cine l-a trimis.' },
 { n: '3', c: '#8a5300', t: 'Întrebare către persoană', d: 'Persoana vizată primește întrebarea și 10 zile pentru răspuns.' },
-{ n: '4', c: '#3b3f9e', t: 'Publicat cu etichetă', d: 'Cu stadiul clar și cu răspunsul persoanei, integral.' },
+{ n: '4', c: '#0e4d3a', t: 'Publicat cu etichetă', d: 'Cu stadiul clar și cu răspunsul persoanei, integral.' },
 { n: '5', c: '#5f6673', t: 'Sau respins', d: 'Fără legătură cu funcția publică, viață privată sau imposibil de verificat.' }
 ]
 };
