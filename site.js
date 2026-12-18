@@ -12,7 +12,7 @@
     s.classList.add('pliat');var h=s.querySelector('h2'),b=document.createElement('button');b.type='button';b.className='plb';b.setAttribute('aria-expanded','false');while(h.firstChild)b.appendChild(h.firstChild);h.appendChild(b);
     b.addEventListener('click',function(){b.setAttribute('aria-expanded',!s.classList.toggle('pliat'))})});
   // sursele stau într-o listă pliată: se deschide când un link duce la una din ele
-  function arata(){var e=location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1))),d=e&&e.closest('details'),s=e&&e.closest('section.pliat');if(s){s.querySelector('.plb').click();e.scrollIntoView()}if(d&&!d.open){d.open=true;e.scrollIntoView()}}
+  function arata(){var e=location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1))),s=e&&e.closest('section.pliat');if(s){s.querySelector('.plb').click();e.scrollIntoView()}var deschis=false;for(var d=e&&e.closest('details');d;d=d.parentElement.closest('details'))if(!d.open){d.open=true;deschis=true}if(deschis)e.scrollIntoView()}
   addEventListener('hashchange',arata);arata();
   // schema de legături: liniile se desenează din rândurile listei, după poziția reală a căsuțelor
   var g=document.querySelector('[data-graf]');

@@ -84,13 +84,26 @@ for x in d['media']:
     if not x.get('vizati'): erori.append(f"media: fără vizați - {x['text']}")
     if 'promisiune' in x and x['promisiune'] not in {p['id'] for p in d['promisiuni']}: erori.append(f"media: promisiune lipsă {x['promisiune']}")
 
+# --- apariții în media, pe ani și luni (cele mai noi sus)
+# Anul cel mai nou e deschis. În fiecare an, dacă sunt cel mult 6 apariții, toate lunile sunt deschise; altfel doar ultima lună.
+LUNI = 'Ianuarie Februarie Martie Aprilie Mai Iunie Iulie August Septembrie Octombrie Noiembrie Decembrie'.split()
+media = []
+for x in sorted(d['media'], key=lambda x: zi(x['data']), reverse=True):
+    z = zi(x['data'])
+    if not media or media[-1]['an'] != z.year: media.append(dict(an=z.year, n=0, luni=[]))
+    a = media[-1]; a['n'] += 1
+    if not a['luni'] or a['luni'][-1]['id'] != f'{z:%Y-%m}': a['luni'].append(dict(id=f'{z:%Y-%m}', nume=LUNI[z.month - 1], randuri=[]))
+    a['luni'][-1]['randuri'].append(x)
+for a in media:
+    for i, l in enumerate(a['luni']): l['deschis'] = a['n'] <= 6 or i == 0
+
 # --- paginile
 def sursa(v):
     s, _, loc = v.partition(' | ')
     return dict(d['surse'][s], id=s, loc=loc)
 env = Environment(loader=FileSystemLoader(R / 'sabloane'), autoescape=True, undefined=ChainableUndefined, trim_blocks=True)
 env.filters['lei'] = lei
-env.globals.update(legaturi=legaturi, tipuri=tipuri, sursa=sursa, d=d, c=c, org=org, etichete=ETICHETE, site=SITE, data_site=DATA_SITE)
+env.globals.update(media=media, legaturi=legaturi, tipuri=tipuri, sursa=sursa, d=d, c=c, org=org, etichete=ETICHETE, site=SITE, data_site=DATA_SITE)
 
 act = next(a for a in d['acte'] if a['id'] == 'a990')
 traseu = sorted(d['act_pagina']['traseu'] + [['12.03.2024', 'Controlul inspecției', 'Depozitul declarat nu e găsit. Data la care actul de control a ajuns la agenție: necunoscută.', ['control | p. 3, pct. 4']]],

@@ -201,6 +201,15 @@
   },
   {
    "sectiune": "media",
+   "afirmatie": "Spune că va răspunde public la articolul despre Recicla Consult.",
+   "eticheta": "",
+   "sursa": "Emisiunea radio din 27.05.2025",
+   "emitent": "Post de radio (exemplu)",
+   "data_sursei": "27.05.2025",
+   "locul": "min. 22:30"
+  },
+  {
+   "sectiune": "media",
    "afirmatie": "Reportaj despre depozitele neautorizate din sud.",
    "eticheta": "",
    "sursa": "Reportajul din 03.02.2025",

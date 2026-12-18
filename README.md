@@ -21,6 +21,15 @@ Generatorul se oprește, fără să scrie nimic, dacă:
 - sumele nu se adună, un link nu duce nicăieri sau un câmp e gol;
 - textul conține un posibil IDNP, un telefon mobil sau un email.
 
+## Apariții în media
+
+Rândurile din `media` se pun în orice ordine. Site-ul le sortează și le grupează singur, cu cele mai noi sus:
+
+- fiecare an și fiecare lună cu apariții apare automat, cu numărul lor;
+- anul cel mai nou e deschis, ceilalți sunt pliați;
+- într-un an cu cel mult 6 apariții sunt deschise toate lunile, altfel doar ultima;
+- fiecare lună are link stabil, de exemplu `#media-2025-05`.
+
 ## Schema de legături
 
 O persoană sau o firmă nouă intră la `noduri`, o legătură la `legaturi`. Legăturile „a semnat acte” se adaugă singure, din lista `acte`. Liniile se desenează în browser, după poziția căsuțelor.
