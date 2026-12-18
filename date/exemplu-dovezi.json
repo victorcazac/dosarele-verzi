@@ -156,6 +156,15 @@
   },
   {
    "sectiune": "media",
+   "afirmatie": "Promite o hartă publică a punctelor de colectare până la mijlocul lui 2027.",
+   "eticheta": "",
+   "sursa": "Emisiunea TV din 14.09.2026",
+   "emitent": "Înregistrare video",
+   "data_sursei": "14.09.2026",
+   "locul": "min. 21:30"
+  },
+  {
+   "sectiune": "media",
    "afirmatie": "Explică de ce a dat aviz negativ proiectului care reducea amenzile.",
    "eticheta": "",
    "sursa": "Știrea din 16.10.2025",
@@ -324,6 +333,15 @@
    "emitent": "Site-ul agenției (fictiv)",
    "data_sursei": "20.11.2024",
    "locul": "pagina registrului"
+  },
+  {
+   "sectiune": "promisiuni",
+   "afirmatie": "Harta publică a punctelor de colectare va fi gata la mijlocul lui 2027.",
+   "eticheta": "În termen",
+   "sursa": "Emisiunea TV din 14.09.2026",
+   "emitent": "Înregistrare video",
+   "data_sursei": "14.09.2026",
+   "locul": "min. 21:30"
   },
   {
    "sectiune": "cronologie",

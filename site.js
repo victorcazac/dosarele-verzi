@@ -14,6 +14,15 @@
   // sursele stau într-o listă pliată: se deschide când un link duce la una din ele
   function arata(){var e=location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1))),s=e&&e.closest('section.pliat');if(s){s.querySelector('.plb').click();e.scrollIntoView()}var deschis=false;for(var d=e&&e.closest('details');d;d=d.parentElement.closest('details'))if(!d.open){d.open=true;deschis=true}if(deschis)e.scrollIntoView()}
   addEventListener('hashchange',arata);arata();
+  // timpul rămas până la termenul promisiunilor, cu data de azi
+  var caz=document.querySelector('[data-azi]');
+  if(caz){var n=new Date(),azi=Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()),zile=function(k){return k+(k===1?' zi':(k%100>19||k%100===0)?' de zile':' zile')},p2=function(k){return(k<10?'0':'')+k};
+    caz.textContent=p2(n.getDate())+'.'+p2(n.getMonth()+1)+'.'+n.getFullYear();
+    document.querySelectorAll('.tr:not([data-final])').forEach(function(t){var a=Date.parse(t.dataset.de),b=Date.parse(t.dataset.termen),x=t.querySelector('[data-rest]'),bt=t.querySelector('.bt');
+      if(isNaN(b)){x.textContent='fără termen, au trecut '+zile(Math.round((azi-a)/864e5));return}
+      var k=Math.round((b-azi)/864e5);x.classList.toggle('dep',k<0);bt.classList.toggle('dep',k<0);
+      x.textContent=k<0?'termen trecut de '+zile(-k):k===0?'termenul e azi':(k===1?'a rămas ':'au rămas ')+zile(k);
+      bt.firstChild.style.width=(k<=0?100:Math.max(1,Math.min(100,(azi-a)/(b-a)*100)))+'%'})}
   // schema de legături: liniile se desenează din rândurile listei, după poziția reală a căsuțelor
   var g=document.querySelector('[data-graf]');
   if(g){var svg=g.querySelector('svg'),r=[].slice.call(document.querySelectorAll('[data-legaturi] .rand')),nod={},ales='',tip='',

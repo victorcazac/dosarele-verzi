@@ -97,13 +97,34 @@ for x in sorted(d['media'], key=lambda x: zi(x['data']), reverse=True):
 for a in media:
     for i, l in enumerate(a['luni']): l['deschis'] = a['n'] <= 6 or i == 0
 
+# --- cât a mai rămas până la termen. Browserul recalculează cu data zilei (site.js); aici e varianta fără JavaScript.
+FINALE = {'Îndeplinită', 'Parțial'}
+zile = lambda n: f"{n} {'zi' if n == 1 else 'de zile' if n % 100 > 19 or n % 100 == 0 else 'zile'}"
+azi = zi(DATA_SITE)
+termene = []
+for p in d['promisiuni']:
+    a, b, r = zi(p['spus']), zi(p['pana']) if 'pana' in p else None, zi(p['realizat']) if 'realizat' in p else None
+    if b and b < a: erori.append(f"promisiunea {p['id']}: termenul e înaintea declarației")
+    if p['stare'] == 'Îndeplinită' and not r: erori.append(f"promisiunea {p['id']}: îndeplinită, fără data realizării")
+    if p['stare'] in ('Neîndeplinită', 'În termen') and not b: erori.append(f"promisiunea {p['id']}: „{p['stare']}” cere un termen")
+    if p['stare'] == 'Neîndeplinită' and b and b >= azi: erori.append(f"promisiunea {p['id']}: „Neîndeplinită” înainte de termen")
+    if r:
+        n = (b - r).days if b else None
+        x = dict(cls='ok', pct=100 if not b or n <= 0 else round((r - a).days / (b - a).days * 100, 1),
+                 rest=f'îndeplinită la {scrie(r)}' + ('' if n is None else f', cu {zile(n)} înainte' if n > 0 else f', cu {zile(-n)} întârziere' if n < 0 else ', la termen'))
+    elif not b: x = dict(cls='ft', pct=100, rest=f"fără termen final, {p['stare'].lower()}" if p['stare'] in FINALE else f'fără termen, au trecut {zile((azi - a).days)}')
+    elif b < azi: x = dict(cls='dep', pct=100, rest=f'termen trecut de {zile((azi - b).days)}')
+    else: x = dict(cls='', pct=max(1, round((azi - a).days / max(1, (b - a).days) * 100, 1)), rest='termenul e azi' if b == azi else f"{'a rămas' if (b - azi).days == 1 else 'au rămas'} {zile((b - azi).days)}")
+    termene.append(dict(p, **x, iso_a=a.isoformat(), iso_b=b.isoformat() if b else '', final=bool(r) or p['stare'] in FINALE))
+termene.sort(key=lambda p: ({'': 0, 'dep': 1, 'ft': 2, 'ok': 3}[p['cls']], p['iso_b']))
+
 # --- paginile
 def sursa(v):
     s, _, loc = v.partition(' | ')
     return dict(d['surse'][s], id=s, loc=loc)
 env = Environment(loader=FileSystemLoader(R / 'sabloane'), autoescape=True, undefined=ChainableUndefined, trim_blocks=True)
 env.filters['lei'] = lei
-env.globals.update(media=media, legaturi=legaturi, tipuri=tipuri, sursa=sursa, d=d, c=c, org=org, etichete=ETICHETE, site=SITE, data_site=DATA_SITE)
+env.globals.update(termene=termene, media=media, legaturi=legaturi, tipuri=tipuri, sursa=sursa, d=d, c=c, org=org, etichete=ETICHETE, site=SITE, data_site=DATA_SITE)
 
 act = next(a for a in d['acte'] if a['id'] == 'a990')
 traseu = sorted(d['act_pagina']['traseu'] + [['12.03.2024', 'Controlul inspecției', 'Depozitul declarat nu e găsit. Data la care actul de control a ajuns la agenție: necunoscută.', ['control | p. 3, pct. 4']]],

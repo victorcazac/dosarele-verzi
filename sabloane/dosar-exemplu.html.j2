@@ -14,7 +14,8 @@
 <a href="#avere"><b>{{c.dif|lei}} lei</b><span>bunuri peste venituri și credite, în 2024</span></a>
 <a href="#promisiuni"><b>{{c.prom_ok}} din {{d.promisiuni|length}}</b><span>promisiuni publice îndeplinite</span></a>
 <a href="#intrebari"><b>{{c.intrebari-c.raspunsuri}}</b><span>întrebări fără răspuns</span></a>
-</div></div></header>
+</div>
+<p class="decl">Într-un dosar real, aici scrie: informațiile vin din surse publice sau din răspunsuri oficiale, cu sursa la fiecare. Selecția, calculele și concluziile aparțin redacției. <a href="cum-lucram.html#precizari">Precizări</a></p></div></header>
 <div class="pag cu" id="continut">
 <details class="cup" open><summary><b data-acum>Pe scurt</b><span>Cuprins ▾</span></summary><div>{% for i,t in cuprins %}<a href="#{{i}}">{{t}}</a>{% endfor %}</div></details>
 <main>
@@ -29,7 +30,10 @@
 {% for l in a.luni %}<details class="luna" id="media-{{l.id}}"{% if l.deschis %} open{% endif %}><summary>{{l.nume}} <span>({{l.randuri|length}})</span></summary><div class="fise">{% for n in l.randuri %}<article class="fisa"><div class="sus"><span>{{n.data}} · {{n.canal}} · {{n.unde}}</span><b>{{n.rol}}</b></div><h3>{{n.text}}</h3>{% if n.promisiune %}{% for p in d.promisiuni if p.id==n.promisiune %}<p class="gri"><a href="#{{p.id}}">Promisiunea</a>: {{m.tag(p.stare)}}</p>{% endfor %}{% else %}<p class="gri">{{n.urmare}}</p>{% endif %}<p class="vizati"><span>Vizați:</span>{% for v in n.vizati %}<span class="viz">{{v}}</span>{% endfor %}</p>{{m.dovezi(n.dovezi)}}</article>{% endfor %}</div></details>{% endfor %}</div></details>{% endfor %}</section>
 
 <section id="promisiuni">{{m.sec('promisiuni','Promisiuni publice','Citate cuvânt cu cuvânt, cu minutul din înregistrare, termenul și verificarea.')}}
-<div class="fise">{% for p in d.promisiuni %}<article class="fisa" id="{{p.id}}"><div class="sus"><span>{{p.unde}} · termen: {{p.termen}}</span>{{m.tag(p.stare)}}</div><h3>„{{p.citat}}”</h3><p>{{p.verificare}}</p>{{m.dovezi(p.dovezi)}}</article>{% endfor %}</div></section>
+<div class="lista termene"><h3>Cât a mai rămas</h3><p class="nota">Calculat pentru <b data-azi>{{data_site}}</b>. Bara pornește de la data declarației și se termină la termen.</p>
+{% for p in termene %}<div class="tr" data-de="{{p.iso_a}}" data-termen="{{p.iso_b}}"{% if p.final %} data-final{% endif %}><div class="tr1"><a href="#{{p.id}}">{{p.citat}}</a><b class="{{p.cls}}" data-rest>{{p.rest}}</b></div><div class="bt {{p.cls}}" aria-hidden="true"><i style="width:{{p.pct}}%"></i></div><div class="tr2"><span>{{p.spus}}</span>{% if p.socotit %}<span class="mj">{{p.socotit}}</span>{% endif %}<span>{{p.pana or 'fără termen final'}}</span></div></div>{% endfor %}
+<p class="nota">Roșu înseamnă că termenul a trecut. Dacă promisiunea s-a îndeplinit sau nu arată eticheta din fișa ei.</p></div>
+<div class="fise" style="margin-top:12px">{% for p in d.promisiuni %}<article class="fisa" id="{{p.id}}"><div class="sus"><span>{{p.unde}} · termen: {{p.termen}}</span>{{m.tag(p.stare)}}</div><h3>„{{p.citat}}”</h3><p>{{p.verificare}}</p>{{m.dovezi(p.dovezi)}}</article>{% endfor %}</div></section>
 
 <section id="cronologie">{{m.sec('cronologie','Cronologie','Datele apar în ordine. Ordinea nu dovedește o legătură între ele.')}}
 <p class="leg-c"><span><i style="background:#0e4d3a"></i>Funcții</span><span><i style="background:#d9a441"></i>Firme</span><span><i style="background:#0f1a17"></i>Avere</span></p>

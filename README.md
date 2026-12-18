@@ -30,6 +30,10 @@ Rândurile din `media` se pun în orice ordine. Site-ul le sortează și le grup
 - într-un an cu cel mult 6 apariții sunt deschise toate lunile, altfel doar ultima;
 - fiecare lună are link stabil, de exemplu `#media-2025-05`.
 
+## Termenele promisiunilor
+
+Graficul „Cât a mai rămas” se face din câmpurile promisiunii: `spus`, `pana` (data termenului), `realizat` (data îndeplinirii) și `socotit` (cum a fost transformat în dată un termen vag). Zilele se recalculează în browser la fiecare deschidere. Generatorul refuză „Îndeplinită” fără dată și „Neîndeplinită” fără termen sau înainte de termen.
+
 ## Schema de legături
 
 O persoană sau o firmă nouă intră la `noduri`, o legătură la `legaturi`. Legăturile „a semnat acte” se adaugă singure, din lista `acte`. Liniile se desenează în browser, după poziția căsuțelor.
