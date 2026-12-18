@@ -1,0 +1,275 @@
+# Dosarul exemplu. TOTUL ESTE FICTIV: persoane, firme, acte, sume.
+# Din acest fișier se generează dosar-exemplu.html, act-14-990.html și firma-verdeciclu.html.
+# O dovadă se scrie "sursa | locul exact" (pagina, rândul, minutul).
+
+persoana:
+  nume: Corneliu Brumaru
+  functie: Director general, din 14.03.2023
+  numire: numit prin ordinul ministrului nr. 77/2023
+  institutie: Agenția pentru Deșeuri și Resurse Secundare (fictivă)
+  inainte: "Înainte: director executiv al Asociației „Reciclatorii Uniți” (2018 - martie 2023), o asociație a firmelor pe care agenția le autorizează și le controlează."
+
+firme:
+  verdeciclu: {nume: VerdeCiclu SRL, link: firma-verdeciclu.html}
+  ecoarc: {nume: EcoArc Logistic SRL}
+  sudmetal: {nume: Sud-Metal Colect SRL}
+
+surse:
+  ani2018: {titlu: "Declarații ANI 2015-2018", tip: pdf, emitent: "Portalul declarațiilor ANI", data: "2015-2018"}
+  ani2022: {titlu: "Declarația ANI la numire, pentru 2022", tip: pdf, emitent: "Portalul declarațiilor ANI", data: "12.04.2023"}
+  ani2023: {titlu: "Declarația ANI pentru 2023", tip: pdf, emitent: "Portalul declarațiilor ANI", data: "28.03.2024"}
+  ani2024: {titlu: "Declarația ANI pentru 2024", tip: pdf, emitent: "Portalul declarațiilor ANI", data: "30.03.2025"}
+  ani2025: {titlu: "Declarația ANI pentru 2025", tip: pdf, emitent: "Portalul declarațiilor ANI", data: "29.03.2026"}
+  anivarlan: {titlu: "Declarația ANI a Elenei Vârlan, 2022", tip: pdf, emitent: "Portalul declarațiilor ANI", data: "20.07.2023"}
+  ord77: {titlu: "Ordinul ministrului nr. 77/2023", tip: pdf, emitent: "Ministerul (fictiv)", data: "13.03.2023"}
+  ord112: {titlu: "Ordinul nr. 112/2023", tip: pdf, emitent: "Agenția (fictivă)", data: "02.05.2023"}
+  ord203: {titlu: "Ordinul nr. 203/2024", tip: pdf, emitent: "Agenția (fictivă)", data: "11.09.2024"}
+  ord41: {titlu: "Ordinul de delegare nr. 41/2025", tip: pdf, emitent: "Agenția (fictivă)", data: "03.02.2025"}
+  regulament: {titlu: "Regulamentul agenției", tip: pdf, emitent: "Ministerul (fictiv)", data: "19.01.2022"}
+  aut211: {titlu: "Autorizația nr. 211/2016", tip: pdf, emitent: "Agenția (fictivă)", data: "12.04.2016"}
+  scr1180: {titlu: "Scrisoarea nr. 14/1180", tip: pdf, emitent: "Agenția (fictivă)", data: "20.06.2023"}
+  scr990: {titlu: "Scrisoarea nr. 14/990", tip: pdf, emitent: "Agenția (fictivă)", data: "18.06.2024"}
+  scr2210: {titlu: "Scrisoarea nr. 14/2210", tip: pdf, emitent: "Agenția (fictivă)", data: "02.12.2024"}
+  scr1045: {titlu: "Scrisoarea nr. 14/1045", tip: pdf, emitent: "Agenția (fictivă)", data: "17.06.2025"}
+  control: {titlu: "Actul de control din 12.03.2024", tip: pdf, emitent: "Inspecția (fictivă)", data: "12.03.2024"}
+  raport2023: {titlu: "Raportul VerdeCiclu pentru 2023", tip: pdf, emitent: "VerdeCiclu SRL", data: "29.04.2024"}
+  raport2024: {titlu: "Raportul VerdeCiclu pentru 2024", tip: pdf, emitent: "VerdeCiclu SRL", data: "28.04.2025"}
+  rsecoarc: {titlu: "Extras din Registrul de stat: EcoArc Logistic", tip: registru, emitent: "Registrul de stat", data: "01.11.2026"}
+  rsverde: {titlu: "Extras din Registrul de stat: VerdeCiclu", tip: registru, emitent: "Registrul de stat", data: "01.11.2026"}
+  rsrecicla: {titlu: "Extras din Registrul de stat: Recicla Consult", tip: registru, emitent: "Registrul de stat", data: "01.11.2026"}
+  rong: {titlu: "Asociația „Reciclatorii Uniți”: extras și statut", tip: registru, emitent: "Registrul de stat", data: "01.11.2026"}
+  rsc: {titlu: "Registrul de stat al controalelor, extras 2023-2025", tip: registru, emitent: "Registrul controalelor", data: "01.11.2026"}
+  c0412: {titlu: "Contractul 0412 și caietul de sarcini", tip: pdf, emitent: "MTender", data: "05.11.2024"}
+  c0388: {titlu: "Contractul 0388", tip: pdf, emitent: "MTender", data: "14.03.2025"}
+  cadastru: {titlu: "Valoarea cadastrală a casei", tip: registru, emitent: "Cadastru", data: "01.11.2026"}
+  anunturi: {titlu: "14 anunțuri Toyota RAV4, salvate cu data", tip: captura, emitent: "Platforme de anunțuri", data: "03-05.2024"}
+  aviz: {titlu: "Avizul negativ la proiectul privind amenzile", tip: pdf, emitent: "Agenția (fictivă)", data: "16.10.2025"}
+  hot: {titlu: "Trei hotărâri privind depozitele din nord", tip: pdf, emitent: "Instanța (fictivă)", data: "2024-2025"}
+  regrap: {titlu: "Registrul public al rapoartelor", tip: registru, emitent: "Site-ul agenției (fictiv)", data: "18.09.2023"}
+  regper: {titlu: "Registrul electronic al deșeurilor periculoase", tip: registru, emitent: "Site-ul agenției (fictiv)", data: "20.11.2024"}
+  rapan: {titlu: "Rapoartele anuale ale agenției, 2020-2025", tip: pdf, emitent: "Agenția (fictivă)", data: "2021-2026"}
+  audit: {titlu: "Auditul agenției pentru 2024", tip: pdf, emitent: "Curtea de Conturi (exemplu)", data: "10.09.2025"}
+  cec: {titlu: "Raportul financiar al Partidului [X] pentru 2022", tip: pdf, emitent: "CEC", data: "2023"}
+  raspuns: {titlu: "Răspunsul lui Corneliu Brumaru, integral", tip: pdf, emitent: "Persoana vizată", data: "20.10.2026"}
+  foi1: {titlu: "Cererea nr. 1 și răspunsul agenției", tip: pdf, emitent: "Corespondență", data: "12.08.2026"}
+  foi2: {titlu: "Cererea nr. 2, prelungirea și răspunsul", tip: pdf, emitent: "Corespondență", data: "20.08.2026"}
+  foi3: {titlu: "Cererea nr. 3, cu numărul de înregistrare", tip: pdf, emitent: "Corespondență", data: "05.10.2026"}
+  foi4: {titlu: "Cererea nr. 4, cu numărul de înregistrare", tip: pdf, emitent: "Corespondență", data: "02.12.2026"}
+  ani_r: {titlu: "Răspunsul ANI privind sesizările", tip: pdf, emitent: "ANI", data: "06.11.2026"}
+  presa: {titlu: "Articolul din 12.05.2025", tip: captura, emitent: "Publicație de investigații (exemplu)", data: "12.05.2025"}
+  v1: {titlu: "Conferința de presă la numire", tip: video, emitent: "Înregistrare video", data: "15.03.2023"}
+  v2: {titlu: "Interviu TV", tip: video, emitent: "Înregistrare video", data: "18.04.2023"}
+  v3: {titlu: "Comunicat video al agenției", tip: video, emitent: "Înregistrare video", data: "06.06.2023"}
+  v4: {titlu: "Ședința publică a ministerului", tip: video, emitent: "Înregistrare video", data: "22.01.2024"}
+  nsocial: {titlu: "Postarea din 09.11.2026", tip: captura, emitent: "Pagina oficială a agenției", data: "09.11.2026"}
+  nstire: {titlu: "Știrea din 16.10.2025", tip: captura, emitent: "Portal de știri (exemplu)", data: "16.10.2025"}
+  nreportaj: {titlu: "Reportajul din 03.02.2025", tip: video, emitent: "Emisiune de investigații (exemplu)", data: "03.02.2025"}
+  depozite: {titlu: "Lista depozitelor neautorizate active", tip: pdf, emitent: "Inspecția (fictivă)", data: "31.12.2025"}
+
+# Afirmațiile din „Pe scurt”. Fiecare are id stabil, etichetă și dovadă.
+afirmatii:
+  - {id: rapoarte-online, parte: bine, eticheta: Confirmat, text: "A pus online toate rapoartele firmelor, cum promisese la numire.", dovezi: ["regrap | pagina registrului", "v1 | min. 04:12"]}
+  - {id: registru-periculoase, parte: bine, eticheta: Confirmat, text: "A lansat registrul electronic al deșeurilor periculoase în noiembrie 2024.", dovezi: ["regper | pagina registrului"]}
+  - {id: depozite-nord, parte: bine, eticheta: Confirmat, text: "Sub conducerea lui, agenția a închis 3 depozite neautorizate în nord și a recuperat 1,4 mil. lei prejudiciu de mediu.", dovezi: ["hot | dispozitivele", "rapan | raportul 2025, p. 31"]}
+  - {id: aviz-amenzi, parte: bine, eticheta: Confirmat, text: "S-a opus în scris proiectului care reducea amenzile pentru depozitare ilegală.", dovezi: ["aviz | p. 1-2"]}
+  - {id: asociatie, parte: intrebari, eticheta: Confirmat, text: "A condus asociația firmelor de reciclare până cu o zi înainte de numire. Acum conduce agenția care le aprobă rapoartele.", dovezi: ["rong | conducere, rândul 3", "ord77 | p. 1"]}
+  - {id: act-14-990, parte: intrebari, eticheta: Confirmat, text: "A aprobat raportul „VerdeCiclu” pentru 2023 la trei luni după un control care nu găsise depozitul declarat.", dovezi: ["scr990 | p. 1", "control | p. 3, pct. 4"], link: act-14-990.html}
+  - {id: ecoarc, parte: intrebari, eticheta: Confirmat, text: "Soția deține 50% din „EcoArc Logistic”, firmă care a câștigat un contract al agenției în 2024, ca singur ofertant.", dovezi: ["rsecoarc | fondatori", "c0412 | p. 1 și 9"]}
+  - {id: recicla, parte: intrebari, eticheta: Confirmat, text: "Are 30% din „Recicla Consult”, care a depus 4 dosare de autorizare la agenția pe care o conduce.", dovezi: ["rsrecicla | fondatori", "ani2025 | secțiunea interese"]}
+  - {id: avere-2024, parte: intrebari, eticheta: Calculul redacției, text: "În 2024 familia a dobândit bunuri cu {dif} lei peste veniturile și creditele declarate în acel an. El spune că diferența vine dintr-o donație pe care nu a declarat-o.", dovezi: ["ani2024 | venituri, bunuri, datorii", "raspuns | p. 1"]}
+
+cronologie:
+  - {cand: "2014-2018", fel: functie, titlu: "Șef secție autorizări la agenție", dovezi: ["ani2018 | funcția"]}
+  - {cand: "12.04.2016", fel: firma, titlu: "Semnează autorizația inițială pentru „VerdeCiclu”", dovezi: ["aut211 | p. 2"]}
+  - {cand: "2018-03.2023", fel: functie, titlu: "Director executiv, Asociația „Reciclatorii Uniți”", text: "„VerdeCiclu” e membru fondator al asociației.", dovezi: ["rong | statut, art. 2"]}
+  - {cand: "14.03.2023", fel: functie, titlu: "Numit director general al agenției", dovezi: ["ord77 | p. 1"]}
+  - {cand: "05.02.2024", fel: firma, titlu: "Soția devine asociată 50% la „EcoArc Logistic”", text: "Firma transportă deșeuri pentru „VerdeCiclu”.", dovezi: ["rsecoarc | fondatori", "raport2024 | anexa 2"]}
+  - {cand: "12.03.2024", fel: firma, titlu: "Controlul inspecției nu găsește depozitul declarat de „VerdeCiclu”", dovezi: ["control | p. 3, pct. 4"]}
+  - {cand: "18.06.2024", fel: firma, titlu: "Aprobă raportul „VerdeCiclu” pentru 2023", dovezi: ["scr990 | p. 1"], link: act-14-990.html}
+  - {cand: "2024", fel: avere, titlu: "Familia cumpără o casă și o mașină", text: "1.492.000 lei, la venituri de 530.000 lei și un credit de 350.000 lei.", dovezi: ["ani2024 | bunuri, datorii"]}
+
+competente:
+  - {ce: "Ce poate semna", text: "Autorizații, scrisorile de aprobare sau respingere a rapoartelor, ordine interne, contracte de achiziții.", dovezi: ["regulament | pct. 14-17"]}
+  - {ce: "Ce nu decide singur", text: "Controalele la firme. Le face inspecția; agenția doar le poate solicita.", dovezi: ["regulament | pct. 22"]}
+  - {ce: "Delegări", text: "Din 03.02.2025, contractele sub 1 mil. lei le semnează directorul adjunct.", dovezi: ["ord41 | p. 1"]}
+  - {ce: "Comisii", text: "Președinte al comisiei de evaluare a rapoartelor, din 2023.", dovezi: ["ord112 | pct. 3"]}
+  - {ce: "Abțineri", text: "Agenția a răspuns că nu are declarații de abținere ale directorului.", dovezi: ["foi2 | răspunsul, p. 1"]}
+
+interese:
+  - {cand: "2018 - 13.03.2023", unde: "Asociația „Reciclatorii Uniți”", rol: "Director executiv, salariat", incheiat: "cu o zi înainte de numire", dovezi: ["ani2022 | funcții", "rong | conducere, rândul 3"]}
+  - {cand: "din 2020", unde: "„Recicla Consult” SRL", rol: "Asociat 30%", obs: "Firma face consultanță pentru autorizații de mediu. A depus 4 dosare la agenție după numirea lui.", dovezi: ["rsrecicla | fondatori", "ani2025 | interese"]}
+  - {cand: "din 2019", unde: "Asociația vânătorilor din raion", rol: "Membru", obs: "Fără venit.", dovezi: ["ani2025 | interese"]}
+
+ani:
+  - {an: "2025", venituri: 548000, credite: 0, bunuri: 0, sursa: ani2025}
+  - {an: "2024", venituri: 530000, credite: 350000, bunuri: 1492000, sursa: ani2024, nota: "Casă 1.120.000 + mașină 372.000."}
+  - {an: "2023", venituri: 486000, credite: 0, bunuri: 180000, sursa: ani2023, nota: "Teren, 6 ari."}
+  - {an: "2022", venituri: 412000, credite: 0, bunuri: 0, sursa: ani2022}
+  - {an: "2019-2021", gol: "Fără declarație: lucra la asociație, nu era funcționar public."}
+  - {an: "2018", venituri: 288000, credite: 0, bunuri: 0, sursa: ani2018}
+
+avere:
+  an: "2024"
+  conturi_inainte: 62000
+  donatie: 600000
+  componente_venit: [["Salariul lui", 312000], ["Salariul soției", 148000], ["Dividende EcoArc Logistic", 70000]]
+  componente_bunuri: [["Casă, 214 m²", 1120000], ["Toyota RAV4, pe numele soției", 372000]]
+
+detalii_ani:
+  - an: "2024"
+    deschis: true
+    randuri:
+      - ["Venituri", "El: salariu agenție 312.000 lei. Soția: salariu 148.000 lei, dividende EcoArc Logistic 70.000 lei."]
+      - ["Imobile", "Casă, 214 m², 1.120.000 lei. Valoarea cadastrală: 1.610.000 lei."]
+      - ["Terenuri", "Teren intravilan, 6 ari, din 2023."]
+      - ["Vehicule", "Toyota RAV4 din 2023, pe numele soției, 372.000 lei."]
+      - ["Conturi", "2 conturi, 41.000 lei în total."]
+      - ["Datorii", "Credit ipotecar 350.000 lei, 2024-2044."]
+      - ["Schimbări față de 2023", "Apar casa, mașina și creditul. Dispare Skoda Octavia. Conturile scad cu 21.000 lei."]
+  - an: "2023"
+    randuri:
+      - ["Venituri", "El: salarii de la asociație și agenție, 338.000 lei. Soția: 148.000 lei."]
+      - ["Terenuri", "Teren, 6 ari, 180.000 lei."]
+      - ["Vehicule", "Skoda Octavia 2015."]
+      - ["Conturi", "2 conturi, 62.000 lei în total."]
+  - an: "2022"
+    randuri:
+      - ["Venituri", "El: 312.000 lei. Soția: 100.000 lei."]
+      - ["Imobile", "Apartament 58 m², din 2012, proprietatea soției."]
+      - ["Vehicule", "Skoda Octavia 2015."]
+
+bunuri:
+  - {fel: "Vândut", ce: "Skoda Octavia 2015", text: "Apare în declarația pentru 2023, lipsește în cea pentru 2024. Prețul și cumpărătorul nu sunt declarați.", stare: "De clarificat", dovezi: ["ani2023 | vehicule", "ani2024 | vehicule"]}
+  - {fel: "Donație", ce: "600.000 lei de la socri, 2024", text: "Spune că banii vin din vânzarea unei proprietăți și că a omis să declare suma.", stare: "Declarat", dovezi: ["raspuns | p. 1"]}
+  - {fel: "Folosință gratuită", ce: "Nimic declarat", text: "Secțiunea e goală în toate declarațiile din 2022-2025.", stare: "Confirmat", dovezi: ["ani2025 | folosință"]}
+  - {fel: "Împrumuturi de la persoane", ce: "Nimic declarat", text: "Singura datorie e creditul ipotecar.", stare: "Confirmat", dovezi: ["ani2024 | datorii"]}
+
+acte:
+  - {id: a990, data: "18.06.2024", act: "Scrisoarea nr. 14/990", firma: verdeciclu, ce: "Raport 2023 aprobat: „ținta realizată”", obs: "Controlul din 12.03.2024 nu găsise depozitul declarat. Nu știm dacă agenția primise actul de control.", stare: "De clarificat", dovezi: ["scr990 | p. 1"], link: act-14-990.html}
+  - {id: a203, data: "11.09.2024", act: "Ordinul nr. 203", firma: ecoarc, ce: "Firma intră în lista transportatorilor autorizați", obs: "La 7 luni după ce soția a devenit asociată. Agenția nu are o abținere a lui.", stare: "De clarificat", dovezi: ["ord203 | anexa, rândul 18", "foi2 | p. 1"]}
+  - {id: a2210, data: "02.12.2024", act: "Scrisoarea nr. 14/2210", firma: sudmetal, ce: "Raport 2023 respins: „documente insuficiente”", dovezi: ["scr2210 | p. 1"]}
+  - {id: a1045, data: "17.06.2025", act: "Scrisoarea nr. 14/1045", firma: verdeciclu, ce: "Raport 2024 aprobat", dovezi: ["scr1045 | p. 1"]}
+  - {id: a1180, data: "20.06.2023", act: "Scrisoarea nr. 14/1180", firma: verdeciclu, ce: "Raport 2022 aprobat: „ținta realizată”", dovezi: ["scr1180 | p. 1"]}
+  - {id: a211, data: "12.04.2016", act: "Autorizația nr. 211", firma: verdeciclu, ce: "Prima autorizație de colectare a firmei", obs: "Semnată ca șef de secție, înainte de a conduce asociația.", dovezi: ["aut211 | p. 2"]}
+acte_total: 41
+
+achizitii:
+  - {id: c0412, an: "2024", cod: "ocds-…-0412 (fictiv)", ofertanti: 1, ce: "Transportul deșeurilor periculoase confiscate, 1,9 mil. lei", castigator: "EcoArc Logistic SRL (soția lui deține 50%)", semnal: "Un singur ofertant. Termen de depunere: 6 zile. Caietul cerea minimum 4 unități ADR.", explicatii: "Piață mică, urgență, cerințe legale de siguranță. De cerut: nota de fundamentare.", dovezi: ["c0412 | p. 1 și 9"]}
+  - {id: c0388, an: "2025", cod: "ocds-…-0388 (fictiv)", ofertanti: 4, ce: "Mentenanța registrului electronic, 640.000 lei", castigator: "firmă fără legături găsite în registre la 01.11.2026", semnal: "Niciun semnal. Contract semnat de directorul adjunct, prin delegare.", dovezi: ["c0388 | p. 1", "ord41 | p. 1"]}
+
+controale:
+  - {firma: Sud-Metal Colect, n: 7, amenzi: 4}
+  - {firma: Recupera Grup, n: 5, amenzi: 2}
+  - {firma: VerdeCiclu, n: 1, amenzi: 0, legat: true}
+  - {firma: EcoArc Logistic, n: 0, amenzi: 0, legat: true}
+
+rezultate:
+  - ["Autorizații emise pe an", "212", "268"]
+  - ["Termen mediu de răspuns", "41 zile", "23 zile"]
+  - ["Controale la firmele de deșeuri, pe an", "38", "29"]
+  - ["Amenzi încasate pe an", "1,1 mil. lei", "0,7 mil. lei"]
+  - ["Amenzi anulate în instanță", "22%", "41%"]
+  - ["Rapoarte de ținte respinse", "9%", "4%"]
+
+# Schema de legături. Se desenează singură din aceste rânduri: un nod sau o legătură nouă apare la următoarea generare.
+# Legăturile „a semnat acte” se adaugă automat din lista „acte” de mai sus.
+noduri:
+  brumaru: {nume: Corneliu Brumaru, rol: director general, fel: centru}
+  socrii: {nume: Socrii, rol: fără funcție publică, fel: om}
+  sotia: {nume: Soția, rol: fără funcție publică, fel: om}
+  varlan: {nume: Elena Vârlan, rol: "șefa Direcției rapoarte (fictivă)", fel: om}
+  recicla: {nume: Recicla Consult SRL, rol: consultanță pentru autorizații, fel: firma}
+  ecoarc: {nume: EcoArc Logistic SRL, rol: transport de deșeuri, fel: firma}
+  verdeciclu: {nume: VerdeCiclu SRL, rol: colectare de deșeuri, fel: firma, link: firma-verdeciclu.html}
+  reciclatorii: {nume: "„Reciclatorii Uniți”", rol: asociație de firme, fel: firma}
+  partid: {nume: "Partidul [X] (fictiv)", rol: partid politic, fel: firma}
+  sudmetal: {nume: Sud-Metal Colect SRL, rol: colectare de deșeuri, fel: firma}
+
+legaturi:
+  - {de: brumaru, la: sotia, tip: Familie, text: "Căsătoriți. Declarația de avere e comună.", eticheta: Confirmat, dovezi: ["ani2024 | familie"]}
+  - {de: sotia, la: ecoarc, tip: Firme, text: "Asociată 50% din 05.02.2024.", eticheta: Confirmat, dovezi: ["rsecoarc | fondatori"]}
+  - {de: brumaru, la: socrii, tip: Bani, text: "El spune că i-au donat 600.000 lei în 2024. Donația nu apare în declarația pentru 2024.", eticheta: Declarat, dovezi: ["raspuns | p. 1", "ani2024 | donații"]}
+  - {de: brumaru, la: varlan, tip: Funcții, text: "A numit-o șefa Direcției rapoarte în 2023.", eticheta: Confirmat, dovezi: ["ord112 | p. 1"]}
+  - {de: varlan, la: reciclatorii, tip: Funcții, text: "Juristă în 2019-2022, când el conducea asociația.", eticheta: Confirmat, dovezi: ["anivarlan | funcții"]}
+  - {de: brumaru, la: reciclatorii, tip: Funcții, text: "Director executiv din 2018 până la 13.03.2023.", eticheta: Confirmat, dovezi: ["rong | conducere, rândul 3"]}
+  - {de: brumaru, la: recicla, tip: Firme, text: "Asociat 30% din 2020.", eticheta: Confirmat, dovezi: ["rsrecicla | fondatori"]}
+  - {de: verdeciclu, la: reciclatorii, tip: Firme, text: "Membru fondator al asociației.", eticheta: Confirmat, dovezi: ["rong | statut, art. 2"]}
+  - {de: ecoarc, la: verdeciclu, tip: Firme, text: "Transportă deșeuri pentru VerdeCiclu.", eticheta: Confirmat, dovezi: ["raport2024 | anexa 2"]}
+  - {de: verdeciclu, la: partid, tip: Bani, text: "Donație de 50.000 lei la 11.12.2022.", eticheta: Confirmat, dovezi: ["cec | p. 12, rândul 40"]}
+
+partide:
+  - {data: "11.12.2022", ce: "„VerdeCiclu” SRL a donat 50.000 lei Partidului [X] (fictiv)", obs: "Ministrul care a semnat numirea din 13.03.2023 a fost propus de același partid. Datele arată doar succesiunea, nu o legătură între ele.", eticheta: Confirmat, dovezi: ["cec | p. 12, rândul 40", "ord77 | p. 1"]}
+
+promisiuni:
+  - {id: p-rapoarte, citat: "Toate rapoartele firmelor vor fi publice online.", unde: "Conferință de presă la numire", termen: "2023", stare: Îndeplinită, verificare: "Registrul rapoartelor e online din 18.09.2023.", dovezi: ["v1 | min. 04:12", "regrap | pagina registrului"]}
+  - {id: p-controale, citat: "Control la fiecare firmă care raportează ținte, o dată pe an.", unde: "Interviu TV", termen: "anual", stare: Parțial, verificare: "11 din 34 de firme au avut controale în fiecare an, 2023-2025.", dovezi: ["v2 | min. 12:40", "rsc | rândurile 1-96"]}
+  - {id: p-sud, citat: "Închidem depozitele neautorizate din sud până în 2025.", unde: "Comunicat video al agenției", termen: "2025", stare: Neîndeplinită, verificare: "9 depozite din sud erau active la 31.12.2025.", dovezi: ["v3 | min. 01:05", "depozite | p. 2"]}
+  - {id: p-periculoase, citat: "Registru electronic al deșeurilor periculoase.", unde: "Ședință publică a ministerului", termen: "2024", stare: Îndeplinită, verificare: "Registrul e online din 20.11.2024.", dovezi: ["v4 | min. 37:18", "regper | pagina registrului"]}
+
+proceduri:
+  - {unde: ANI, ce: "Nicio procedură deschisă și niciun act de constatare la 06.11.2026", eticheta: Confirmat, dovezi: ["ani_r | p. 1"]}
+  - {unde: Curtea de Conturi, ce: "Auditul pentru 2024: 4 constatări la achizițiile agenției, inclusiv contractul 0412", eticheta: Confirmat, dovezi: ["audit | p. 18-21"]}
+  - {unde: Instanțe, ce: "41% din amenzile contestate în 2023-2025 au fost anulate. Motivul cel mai frecvent: vicii de procedură", eticheta: Confirmat, dovezi: ["rapan | raportul 2025, p. 44"]}
+
+intrebari:
+  - {intrebare: "De unde sunt banii pentru casa din 2024?", trimisa: "02.10.2026", raspuns: "Socrii ne-au donat 600.000 lei din vânzarea unei proprietăți. Am omis din greșeală să declar.", primit: "20.10.2026"}
+  - {intrebare: "De ce ați aprobat raportul VerdeCiclu pentru 2023 după controlul din martie 2024?", trimisa: "02.10.2026", raspuns: "Raportul s-a aprobat pe baza documentelor. Controlul e altă procedură.", primit: "20.10.2026"}
+  - {intrebare: "V-ați abținut la deciziile privind EcoArc Logistic?", trimisa: "02.10.2026"}
+  - {intrebare: "Ați declarat un conflict de interese la numire sau după?", trimisa: "02.10.2026"}
+
+cereri:
+  - {nr: 1, ce: "Lista controalelor solicitate în 2023-2025, pe firme", inregistrata: "03.08.2026", raspuns: "12.08.2026", rezultat: "Răspuns complet.", dovezi: ["foi1 | p. 1-4"]}
+  - {nr: 2, ce: "Declarațiile de abținere ale directorului", inregistrata: "03.08.2026", prelungita: "11.08.2026", raspuns: "20.08.2026", rezultat: "„Nu dispunem de astfel de documente.”", dovezi: ["foi2 | p. 1"]}
+  - {nr: 3, ce: "Ordinele de numire din 2023", inregistrata: "05.10.2026", rezultat: "Nu am primit nici răspuns, nici anunț de prelungire.", dovezi: ["foi3 | p. 1"]}
+  - {nr: 4, ce: "Registrul de intrare al agenției, martie - iunie 2024", inregistrata: "02.12.2026", rezultat: "Arată dacă actul de control ajunsese la agenție înainte de scrisoarea 14/990.", dovezi: ["foi4 | p. 1"]}
+
+infirmate:
+  - {data: "12.05.2025", titlu: "„Directorul a semnat contractul 0388”", text: "A apărut într-un articol. Contractul e semnat de directorul adjunct, prin ordinul de delegare nr. 41/2025.", eticheta: Infirmat, dovezi: ["presa | captura 2", "c0388 | p. 9, semnături", "ord41 | p. 1"]}
+
+schimba:
+  - ["Suma din 2024", "Contractul de donație și dovada transferului de 600.000 lei. Dacă apar, diferența se recalculează la {rest} lei."]
+  - ["Scrisoarea 14/990", "Registrul de intrare al agenției. Dacă actul de control nu ajunsese la agenție până la 18.06.2024, aprobarea are altă explicație."]
+  - ["EcoArc Logistic", "O abținere sau o delegare pentru ordinul 203/2024 și contractul 0412."]
+  - ["Numărul de controale", "Clasa de risc a fiecărei firme. Fără ea, diferența de controale nu poate fi interpretată."]
+
+istoric:
+  - {data: "03.12.2026", tip: "Corecție", text: "Reperul de piață al mașinii, recalculat cu anunțuri pentru motorizarea corectă: mediana a trecut de la 600.000 la 545.000 lei."}
+  - {data: "02.12.2026", tip: "Adăugat", text: "Cererea nr. 4, pentru registrul de intrare al agenției."}
+  - {data: "09.11.2026", tip: "Noutate", text: "Postare oficială despre actele de control, adăugată la „Apariții și declarații în media”."}
+  - {data: "06.11.2026", tip: "Adăugat", text: "Răspunsul ANI: nicio procedură deschisă."}
+  - {data: "20.10.2026", tip: "Răspuns", text: "Publicate integral răspunsurile lui la 2 întrebări. Donația socrilor, adăugată ca Declarat."}
+  - {data: "16.10.2026", tip: "Corecție", text: "Cine a semnat contractul 0388: directorul adjunct, nu directorul general."}
+  - {data: "15.10.2026", tip: "Publicat", text: "Prima versiune a dosarului, după termenul de 10 zile pentru replică."}
+
+act_pagina:
+  fapte:
+    - ["Ce s-a semnat", "Scrisoarea prin care agenția aprobă raportul „VerdeCiclu” pentru 2023: „ținta realizată”.", ["scr990 | p. 1"]]
+    - ["Ce dovedește", "Corneliu Brumaru a semnat aprobarea la 18.06.2024. Controlul din 12.03.2024 nu găsise depozitul declarat de firmă.", ["scr990 | p. 1, semnătura", "control | p. 3, pct. 4"]]
+    - ["Ce nu dovedește", "Că semnatarul cunoștea rezultatul controlului. Nici că raportul era greșit: controlul e din 2024, raportul e despre 2023.", []]
+    - ["Ce mai trebuie obținut", "Registrul de intrare al agenției din martie - iunie 2024, cerut la 02.12.2026, și nota de evaluare a raportului.", ["foi4 | p. 1"]]
+  traseu:
+    - ["29.04.2024", "VerdeCiclu depune raportul", "Declară un depozit de 1.200 m².", ["raport2023 | p. 6"]]
+    - ["[dată necunoscută]", "Direcția rapoarte evaluează raportul", "Nota de evaluare nu e publică. Direcția e condusă de Elena Vârlan (fictivă).", ["ord112 | p. 1"]]
+    - ["18.06.2024", "Directorul general semnează aprobarea", "Competența: regulamentul agenției, pct. 15.", ["scr990 | p. 1", "regulament | pct. 15"]]
+    - ["20.10.2026", "Răspunsul lui", "„Raportul s-a aprobat pe baza documentelor. Controlul e altă procedură.”", ["raspuns | p. 2"]]
+
+firma_pagina:
+  date:
+    - ["Activitate", "Colectarea și tratarea deșeurilor nepericuloase", ["rsverde | activități"]]
+    - ["Înregistrată", "2015", ["rsverde | p. 1"]]
+    - ["Asociații", "Membru fondator al Asociației „Reciclatorii Uniți”", ["rong | statut, art. 2"]]
+    - ["Transportator", "EcoArc Logistic SRL", ["raport2024 | anexa 2"]]
+    - ["Controale 2023-2025", "1 control, fără amenzi", ["rsc | rândul 57"]]
+    - ["Donații politice", "50.000 lei către Partidul [X] (fictiv), 11.12.2022", ["cec | p. 12, rândul 40"]]
+
+# Apariții și declarații în media. rol: „A declarat” (vorbește el) sau „E vizat” (se scrie despre el).
+# vizati: etichetele celor despre care e vorba; din ele se va face și pagina de noutăți de mediu.
+media:
+  - {data: "09.11.2026", canal: Social media oficial, unde: "Pagina oficială a agenției", rol: A declarat, text: "Anunță că registrul rapoartelor va include și actele de control.", vizati: [Corneliu Brumaru, Agenția (fictivă)], urmare: "Promisiune fără termen. Intră în lista promisiunilor când are unul.", dovezi: ["nsocial | postarea, captură"]}
+  - {data: "16.10.2025", canal: Presă online, unde: "Portal de știri (exemplu)", rol: A declarat, text: "Explică de ce a dat aviz negativ proiectului care reducea amenzile.", vizati: [Corneliu Brumaru, Ministerul (fictiv)], urmare: "Avizul există și e folosit la „Pe scurt”.", dovezi: ["nstire | captura 1", "aviz | p. 1-2"]}
+  - {data: "12.05.2025", canal: Presă online, unde: "Publicație de investigații (exemplu)", rol: E vizat, text: "Articol despre cota din Recicla Consult și despre contractul 0388.", vizati: [Corneliu Brumaru, Recicla Consult, Agenția (fictivă)], urmare: "Cota se confirmă în registru. Semnătura pe contractul 0388 e infirmată: a semnat directorul adjunct.", dovezi: ["presa | capturi 1-3", "rsrecicla | fondatori", "c0388 | p. 9, semnături"]}
+  - {data: "03.02.2025", canal: Reportaj TV, unde: "Emisiune de investigații (exemplu)", rol: E vizat, text: "Reportaj despre depozitele neautorizate din sud.", vizati: [Agenția (fictivă), Inspecția (fictivă)], urmare: "Legat de promisiunea din 06.06.2023.", dovezi: ["nreportaj | min. 08:15"]}
+  - {data: "22.01.2024", canal: Ședință publică, unde: "Ministerul (fictiv)", rol: A declarat, text: "Promite registrul electronic al deșeurilor periculoase.", vizati: [Corneliu Brumaru], promisiune: p-periculoase, dovezi: ["v4 | min. 37:18"]}
+  - {data: "06.06.2023", canal: Social media oficial, unde: "Pagina oficială a agenției", rol: A declarat, text: "Comunicat video: depozitele din sud, închise până în 2025.", vizati: [Corneliu Brumaru, Agenția (fictivă)], promisiune: p-sud, dovezi: ["v3 | min. 01:05"]}
+  - {data: "18.04.2023", canal: Interviu TV, unde: "Post TV (exemplu)", rol: A declarat, text: "Promite un control pe an la fiecare firmă care raportează ținte.", vizati: [Corneliu Brumaru], promisiune: p-controale, dovezi: ["v2 | min. 12:40"]}
+  - {data: "15.03.2023", canal: Conferință de presă, unde: "Agenția (fictivă)", rol: A declarat, text: "Promite publicarea tuturor rapoartelor firmelor.", vizati: [Corneliu Brumaru], promisiune: p-rapoarte, dovezi: ["v1 | min. 04:12"]}

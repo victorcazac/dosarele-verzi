@@ -1,0 +1,9 @@
+{% extends '_baza.html.j2' %}{% block corp %}
+<header class="antet"><div><p class="fir"><a href="dosar-exemplu.html">Dosar exemplu</a> › Firme</p><h1>VerdeCiclu SRL</h1><p class="func">Firmă fictivă de colectare a deșeurilor</p>
+<div class="stare"><span>{{acte_f|length}} acte ale agenției</span><span>1 control în 2023-2025</span><span>Actualizat la <b>{{c.actualizat}}</b></span></div>
+<div class="act"><button class="but plin" type="button" data-distribuie>Distribuie pagina</button></div></div></header>
+<main class="pag" id="continut">
+<section id="firma">{{m.sec('firma','Date despre firmă')}}<div class="lista">{% for a,b,v in d.firma_pagina.date %}<div class="rand"><b>{{a}}</b><div>{{b}}{{m.dovezi(v)}}</div></div>{% endfor %}</div><p class="nota">Asociații și administratorii persoane fizice nu sunt numiți aici: nu au funcție publică.</p></section>
+<section id="acte">{{m.sec('acte','Actele agenției despre firmă','Aceleași rânduri ca în dosarul semnatarului.')}}<div class="fise">{% for a in acte_f %}<article class="fisa"><div class="sus"><span>{{a.data}} · {{a.act}}</span>{% if a.stare %}{{m.tag(a.stare)}}{% endif %}</div><h3>{% if a.link %}<a href="{{a.link}}">{{a.ce}}</a>{% else %}{{a.ce}}{% endif %}</h3><p>Semnatar: <a href="dosar-exemplu.html">{{d.persoana.nume}}</a></p>{% if a.obs %}<p class="gri">{{a.obs}}</p>{% endif %}{{m.dovezi(a.dovezi)}}</article>{% endfor %}</div></section>
+<section id="control">{{m.sec('control','Controlul din 12.03.2024')}}<div class="lista"><div class="rand"><b>Constatare</b><div>Depozitul declarat nu a fost găsit la adresa verificată.{{m.dovezi(['control | p. 3, pct. 4'])}}</div></div><div class="rand"><b>Ce nu știm</b><div>Dacă firma a contestat constatarea sau a mutat depozitul. Actul nu spune.</div></div></div></section>
+</main>{% endblock %}

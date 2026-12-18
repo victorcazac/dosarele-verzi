@@ -1,0 +1,38 @@
+{% import '_macro.html.j2' as m with context -%}
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{titlu}} - Dosarele Verzi</title>
+<meta name="description" content="{{descriere}}">
+<link rel="canonical" href="{{site}}{{'' if pagina=='index.html' else pagina}}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_MD">
+<meta property="og:site_name" content="Dosarele Verzi">
+<meta property="og:title" content="{{titlu}}">
+<meta property="og:description" content="{{descriere}}">
+<meta property="og:url" content="{{site}}{{'' if pagina=='index.html' else pagina}}">
+<meta property="og:image" content="{{site}}img/{{imagine}}-link.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{titlu}}. {{descriere}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/semn.svg" type="image/svg+xml">
+<link rel="preload" href="fonturi/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body id="sus">
+<a class="sari" href="#continut">Sari la conținut</a>
+<div class="banda{{' fictiv' if fictiv}}">{% if fictiv %}<b>Exemplu fictiv.</b> Persoana, firmele, actele și sumele sunt inventate.{% else %}<b>Prototip.</b> Structura instituțiilor e reală; niciun profil real nu e publicat.{% endif %}</div>
+<nav class="bara" aria-label="Meniul principal"><div>
+<a class="logo" href="index.html"><img src="img/semn.svg" alt="" width="20" height="24">Dosarele Verzi</a>
+{% set pag_meniu = [('organigrama.html','Organigrama'),('dosar-exemplu.html','Dosar exemplu'),('profil-ministru.html','Șabloane'),('cum-lucram.html','Cum lucrăm')] %}
+<div class="lat">{% for h,t in pag_meniu %}<a href="{{h}}"{% if h==meniu %} aria-current="page"{% endif %}>{{t}}</a>{% endfor %}</div>
+<details class="meniu"><summary>Meniu</summary><div>{% for h,t in pag_meniu %}<a href="{{h}}">{{t}}</a>{% endfor %}</div></details>
+</div></nav>
+{% block corp %}{% endblock %}
+<footer class="subsol"><p><b>Dosarele Verzi</b> · prototip, actualizat la {{data_site}}. Publicăm doar ce se sprijină pe documente. Legalitatea unei averi sau a unui conflict de interese o constată ANI și instanțele, nu noi.</p>
+<p><a href="cum-lucram.html">Cum lucrăm</a> · <a href="cum-lucram.html#interese">Interese și recuzare</a> · <a href="cum-lucram.html#corectii">Corecții</a> · <a href="cum-lucram.html#date">Date personale</a> · <a href="trimite.html">Contribuții</a> · <a href="https://github.com/victorcazac/dosarele-verzi">Codul</a></p></footer>
+</body>
+</html>

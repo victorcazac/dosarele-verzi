@@ -1,0 +1,10 @@
+{% extends '_baza.html.j2' %}{% block corp %}
+<header class="antet"><div><p class="fir"><a href="dosar-exemplu.html#acte">Acte semnate</a> › Scrisoarea nr. 14/990</p>
+<h1>Scrisoarea nr. 14/990 din {{act.data}}</h1><p class="func">{{act.ce}}</p>
+<div class="stare"><span>Semnatar: <a href="dosar-exemplu.html">{{d.persoana.nume}}</a></span><span>Firma: <a href="firma-verdeciclu.html">VerdeCiclu SRL</a></span><span>Actualizat la <b>{{c.actualizat}}</b></span></div>
+<div class="act"><button class="but plin" type="button" data-distribuie>Distribuie actul</button></div></div></header>
+<main class="pag" id="continut">
+<section id="raspunsuri">{{m.sec('raspunsuri','Ce știm despre act')}}<div class="lista">{% for a,b,v in d.act_pagina.fapte %}<div class="rand"><b>{{a}}</b><div>{{b}}{{m.dovezi(v)}}</div></div>{% endfor %}</div></section>
+<section id="traseu">{{m.sec('traseu','Traseul deciziei','Cine a cerut, cine a evaluat, cine a semnat. Pasul fără document e marcat.')}}<ol class="timp">{% for t in traseu %}<li><time>{{t[0]}}</time><div><h3>{{t[1]}}</h3><p>{{t[2]}}</p>{{m.dovezi(t[3])}}</div></li>{% endfor %}</ol></section>
+<section id="cerere">{{m.sec('cerere','Ce am cerut oficial')}}{% for x in d.cereri if x.nr==4 %}<article class="fisa"><div class="sus"><span>Înregistrată la {{x.inregistrata}} · termen: {{x.termen}}</span>{{m.tag(x.stare)}}</div><h3>{{x.ce}}</h3><p>{{x.rezultat}}</p>{{m.dovezi(x.dovezi)}}</article>{% endfor %}</section>
+</main>{% endblock %}

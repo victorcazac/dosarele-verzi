@@ -1,0 +1,116 @@
+{% extends '_baza.html.j2' %}
+{% macro lista_fapte(p) %}<ul>{% for a in d.afirmatii if a.parte==p %}<li id="fapt-{{a.id}}"><p>{{a.text}} {{m.tag(a.eticheta)}}</p>{{m.dovezi(a.dovezi)}}{% if a.link %}<a class="nota" href="{{a.link}}">Vezi pagina actului</a>{% endif %}</li>{% endfor %}</ul>{% endmacro %}
+{% macro fisa_act(a) %}<article class="fisa" id="act-{{a.id}}"><div class="sus"><span>{{a.data}} · {{a.act}}</span>{% if a.stare %}{{m.tag(a.stare)}}{% endif %}</div><h3>{{a.ce}}</h3><p>{% if d.firme[a.firma].link %}<a href="{{d.firme[a.firma].link}}">{{d.firme[a.firma].nume}}</a>{% else %}{{d.firme[a.firma].nume}}{% endif %}</p>{% if a.obs %}<p class="gri">{{a.obs}}</p>{% endif %}{{m.dovezi(a.dovezi)}}{% if a.link %}<a class="nota" href="{{a.link}}">Vezi pagina actului</a>{% endif %}</article>{% endmacro %}
+{% block corp %}
+<header class="antet"><div>
+<p class="fir"><a href="organigrama.html">Organigrama</a> › {{d.persoana.institutie}} › Conducere</p>
+<h1>{{d.persoana.nume}}</h1>
+<p class="func">{{d.persoana.functie}}, {{d.persoana.numire}}</p>
+<p class="inainte">{{d.persoana.inainte}}</p>
+<div class="stare"><span>Actualizat la <b>{{c.actualizat}}</b></span><a href="#intrebari">{{c.raspunsuri}} din {{c.intrebari}} întrebări au răspuns</a><a href="#istoric">{{c.corectii}} corecții</a></div>
+<div class="act"><button class="but plin" type="button" data-distribuie>Distribuie dosarul</button><a class="but" href="img/dosar-exemplu-feed.png" download>Fișa pentru postare (PNG)</a></div>
+<div class="cifre">
+<a href="#acte"><b>{{d.acte_total}}</b><span>acte semnate găsite, 2016-2026</span></a>
+<a href="#avere"><b>{{c.dif|lei}} lei</b><span>bunuri peste venituri și credite, în 2024</span></a>
+<a href="#promisiuni"><b>{{c.prom_ok}} din {{d.promisiuni|length}}</b><span>promisiuni publice îndeplinite</span></a>
+<a href="#intrebari"><b>{{c.intrebari-c.raspunsuri}}</b><span>întrebări fără răspuns</span></a>
+</div></div></header>
+<div class="pag cu" id="continut">
+<details class="cup" open><summary><b data-acum>Pe scurt</b><span>Cuprins ▾</span></summary><div>{% for i,t in cuprins %}<a href="#{{i}}">{{t}}</a>{% endfor %}</div></details>
+<main>
+<section id="pe-scurt">{{m.sec('pe-scurt','Pe scurt','Aceleași reguli pentru ambele părți: fiecare afirmație are etichetă, document și locul exact din document.')}}
+<div class="scurt"><div><h3><i>+</i>Ce a făcut bine</h3>{{lista_fapte('bine')}}</div><div class="q"><h3><i>?</i>Ce ridică întrebări</h3>{{lista_fapte('intrebari')}}</div></div>
+<details class="pl"><summary>Ce înseamnă etichetele</summary><div>
+{% for e,t in etichete %}<div class="rand"><span>{{m.tag(e)}}</span><span>{{t}}</span></div>{% endfor %}</div></details></section>
+
+<section id="media">{{m.sec('media','Apariții și declarații în media','Știri, reportaje, emisiuni și postări oficiale în care vorbește sau e vizat. Rezumat, link și ce am făcut cu informația.')}}
+<div class="fise">{% for n in d.media %}<article class="fisa"><div class="sus"><span>{{n.data}} · {{n.canal}} · {{n.unde}}</span><b>{{n.rol}}</b></div><h3>{{n.text}}</h3>{% if n.promisiune %}{% for p in d.promisiuni if p.id==n.promisiune %}<p class="gri"><a href="#{{p.id}}">Promisiunea</a>: {{m.tag(p.stare)}}</p>{% endfor %}{% else %}<p class="gri">{{n.urmare}}</p>{% endif %}<p class="vizati"><span>Vizați:</span>{% for v in n.vizati %}<span class="viz">{{v}}</span>{% endfor %}</p>{{m.dovezi(n.dovezi)}}</article>{% if loop.index==4 %}</div><details class="pl"><summary>Mai vechi ({{d.media|length-4}})</summary><div class="fise">{% endif %}{% endfor %}</div></details></section>
+
+<section id="promisiuni">{{m.sec('promisiuni','Promisiuni publice','Citate cuvânt cu cuvânt, cu minutul din înregistrare, termenul și verificarea.')}}
+<div class="fise">{% for p in d.promisiuni %}<article class="fisa" id="{{p.id}}"><div class="sus"><span>{{p.unde}} · termen: {{p.termen}}</span>{{m.tag(p.stare)}}</div><h3>„{{p.citat}}”</h3><p>{{p.verificare}}</p>{{m.dovezi(p.dovezi)}}</article>{% endfor %}</div></section>
+
+<section id="cronologie">{{m.sec('cronologie','Cronologie','Datele apar în ordine. Ordinea nu dovedește o legătură între ele.')}}
+<p class="leg-c"><span><i style="background:#0e4d3a"></i>Funcții</span><span><i style="background:#d9a441"></i>Firme</span><span><i style="background:#0f1a17"></i>Avere</span></p>
+<ol class="timp">{% for t in d.cronologie %}<li class="{{t.fel}}"><time>{{t.cand}}</time><div><h3>{% if t.link %}<a href="{{t.link}}">{{t.titlu}}</a>{% else %}{{t.titlu}}{% endif %}</h3>{% if t.text %}<p>{{t.text}}</p>{% endif %}{{m.dovezi(t.dovezi)}}</div></li>{% endfor %}</ol></section>
+
+<section id="competente">{{m.sec('competente','Ce poate decide','Competențele din regulament, delegările, comisiile și abținerile.')}}
+<div class="lista">{% for x in d.competente %}<div class="rand"><b>{{x.ce}}</b><div>{{x.text}}{{m.dovezi(x.dovezi)}}</div></div>{% endfor %}</div></section>
+
+<section id="interese">{{m.sec('interese','Interese și funcții','Din declarațiile de interese și din registre.')}}
+<div class="fise">{% for x in d.interese %}<article class="fisa"><div class="sus"><span>{{x.cand}} · {{x.unde}}</span>{% if x.incheiat %}<span>Încheiat</span>{% endif %}</div><h3>{% if x.incheiat %}<s>{{x.rol}}</s>{% else %}{{x.rol}}{% endif %}</h3><p>{% if x.incheiat %}Încheiat {{x.incheiat}}.{% else %}{{x.obs}}{% endif %}</p>{{m.dovezi(x.dovezi)}}</article>{% endfor %}</div></section>
+
+<section id="acte">{{m.sec('acte','Acte semnate',d.acte|length~' din '~d.acte_total~' acte: cele despre firmele din acest dosar.')}}
+<div class="fise">{% for a in d.acte[:3] %}{{fisa_act(a)}}{% endfor %}</div>
+<details class="pl"><summary>Celelalte {{d.acte|length-3}} acte</summary><div class="fise">{% for a in d.acte[3:] %}{{fisa_act(a)}}{% endfor %}</div></details></section>
+
+<section id="avere">{{m.sec('avere','Analiza averii','Calculul redacției pentru '~d.avere.an~', din sumele declarate.')}}
+<table class="tabel"><tbody>
+{% for t,v in d.avere.componente_bunuri %}<tr><td>{{t}}</td><td>{{v|lei}}</td></tr>{% endfor %}
+<tr class="tot"><td>Bunuri dobândite</td><td>{{c.bunuri|lei}}</td></tr>
+{% for t,v in d.avere.componente_venit %}<tr><td>{{t}}</td><td>- {{v|lei}}</td></tr>{% endfor %}
+<tr><td>Credit ipotecar</td><td>- {{c.credite|lei}}</td></tr>
+<tr class="tot"><td>Bunuri peste venituri și credite</td><td>{{c.dif|lei}} lei</td></tr></tbody></table>
+{{m.dovezi(['ani2024 | venituri, bunuri, datorii'])}}
+<h3 style="margin-top:24px">Ce poate explica diferența</h3>
+<div class="lista" style="margin-top:8px">
+<div class="rand"><b>Banii din conturi</b><div>La sfârșitul lui 2023 familia avea {{d.avere.conturi_inainte|lei}} lei în conturi. Dacă i-a folosit pe toți, rămân {{(c.dif-d.avere.conturi_inainte)|lei}} lei.{{m.dovezi(['ani2023 | conturi'])}}</div></div>
+<div class="rand"><b>Donația declarată de el</b><div>{{d.avere.donatie|lei}} lei, fără document până acum. Dacă se confirmă, rămân {{c.rest|lei}} lei.{{m.dovezi(['raspuns | p. 1'])}}</div></div>
+<div class="rand"><b>Mașina vândută</b><div>Prețul nu e declarat, deci nu intră în calcul.{{m.dovezi(['ani2024 | vehicule'])}}</div></div></div>
+<p class="nota">Calculul nu scade cheltuielile de trai, fiindcă nu apar în declarații. O diferență nu dovedește o avere ilicită; asta poate constata doar ANI.</p>
+<div class="fisa" style="margin-top:18px"><div class="sus"><span>Reper de piață, orientativ</span></div><h3>Toyota RAV4 din 2023</h3><p>Declarat: 372.000 lei. Prețul cerut în 14 anunțuri comparabile: între 489.000 și 610.000 lei, mediana 545.000.</p><p class="gri">Anunțurile arată prețul cerut, nu cel plătit. Starea mașinii și o achiziție la licitație pot explica diferența. Nu intră în calculul de mai sus.</p>{{m.dovezi(['anunturi | capturi 1-14','ani2024 | vehicule'])}}</div></section>
+
+<section id="declaratii">{{m.sec('declaratii','Declarațiile, an cu an','Veniturile familiei, creditele noi și bunurile dobândite.')}}
+<p class="leg-c"><span><i style="background:#0e4d3a"></i>Venituri</span><span><i style="background:#d9a441"></i>Credite noi</span><span><i style="background:#0f1a17"></i>Bunuri</span><span><i style="background:#b42318"></i>Bunuri peste venituri și credite</span></p>
+{% for a in d.ani %}<div class="an"><div><b>{{a.an}}</b>{% if a.sursa %}{{m.dovezi([a.sursa~' | integral'])}}{% endif %}</div><div>{% if a.gol %}<p>{{a.gol}}</p>{% else %}{% for t,k,v in [('Venituri','',a.venituri),('Credite noi','cr',a.credite),('Bunuri dobândite','bu',a.bunuri)] %}<div class="bb{{' trece' if k=='bu' and v>a.venituri+a.credite}}"><span>{{t}}</span><span>{% if v %}<i class="{{k}}" style="width:{{(v/15000)|round(1)}}%"></i>{% endif %}</span><b>{{v|lei}}</b></div>{% endfor %}{% if a.nota %}<p class="nota" style="margin-top:6px">{{a.nota}}</p>{% endif %}{% endif %}</div></div>{% endfor %}
+{% for a in d.detalii_ani %}<details class="pl"><summary>{{a.an}}, pe categorii</summary><div>{% for k,v in a.randuri %}<div class="rand"><b>{{k}}</b><span>{{v}}</span></div>{% endfor %}</div></details>{% endfor %}</section>
+
+<section id="bunuri">{{m.sec('bunuri','Traseul bunurilor','Ce s-a vândut, ce s-a primit și ce e folosit gratuit.')}}
+<div class="fise doua">{% for b in d.bunuri %}<article class="fisa"><div class="sus"><span>{{b.fel}}</span>{{m.tag(b.stare)}}</div><h3>{{b.ce}}</h3><p>{{b.text}}</p>{{m.dovezi(b.dovezi)}}</article>{% endfor %}</div></section>
+
+<section id="achizitii">{{m.sec('achizitii','Achiziții publice','Contracte ale agenției din MTender. Un semnal e un motiv de verificare, nu o concluzie.')}}
+<div class="fise">{% for x in d.achizitii %}<article class="fisa"><div class="sus"><span>{{x.an}} · {{x.cod}}</span><span>{{x.ofertanti}} {{'ofertant' if x.ofertanti==1 else 'ofertanți'}}</span></div><h3>{{x.ce}}</h3><p>Câștigător: {{x.castigator}}</p><p>{{x.semnal}}</p>{% if x.explicatii %}<p class="gri">Explicații posibile: {{x.explicatii}}</p>{% endif %}{{m.dovezi(x.dovezi)}}</article>{% endfor %}</div></section>
+
+<section id="controale">{{m.sec('controale','Controale, pe firme','Controalele inspecției la patru firme de colectare, 2023-2025.')}}
+<div>{% for x in d.controale %}<div class="cc{{' legat' if x.legat}}"><b>{{x.firma}}</b><span>{% if x.n %}<i style="width:{{(x.n/8*100)|round}}%"></i>{% endif %}</span><span>{% if x.n %}{{x.n}} {{'control' if x.n==1 else 'controale'}}, {{x.amenzi}} amenzi{% else %}niciun control{% endif %}</span></div>{% endfor %}</div>
+{{m.dovezi(['rsc | rândurile 1-96'])}}
+<p class="nota">Galben: firme cu o legătură confirmată cu el. Controalele le decide inspecția, nu agenția. Diferența poate veni din clasa de risc, sesizări sau activitate; clasa de risc nu e publică.</p></section>
+
+<section id="rezultate">{{m.sec('rezultate','Rezultatele instituției','Media pe an în 2020-2022 și în 2023-2025, perioada mandatului lui.')}}
+<table class="tabel trei"><thead><tr><th>Indicator</th><th>2020-2022</th><th>2023-2025</th></tr></thead><tbody>{% for a,b,x in d.rezultate %}<tr><td>{{a}}</td><td>{{b}}</td><td>{{x}}</td></tr>{% endfor %}</tbody></table>
+{{m.dovezi(['rapan | anexele statistice'])}}
+<p class="nota">Cifrele sunt asociate cu perioada, nu atribuite persoanei. Bugetul, legile și personalul s-au schimbat și ele.</p></section>
+
+<section id="legaturi">{{m.sec('legaturi','Rudenie și legături','Alege o persoană sau o firmă ca să-i vezi legăturile. Intră doar legături cu document sau declarate de el. Rudele fără funcție publică nu sunt numite.')}}
+<div class="filtre" data-filtre hidden><button type="button" aria-pressed="true" data-tip="">Toate</button>{% for t in tipuri %}<button type="button" aria-pressed="false" data-tip="{{t}}">{{t}}</button>{% endfor %}</div>
+<div class="graf" data-graf><svg aria-hidden="true"></svg>
+{% for fel,titlu in [('om','Oameni'),('centru',''),('firma','Firme și organizații')] %}<div class="col {{fel}}">{% if titlu %}<p>{{titlu}}</p>{% endif %}{% for i,n in d.noduri.items() if n.fel==fel %}<button type="button" class="nod" data-nod="{{i}}" aria-pressed="false"><b>{{n.nume}}</b><small>{{n.rol}}</small></button>{% endfor %}</div>{% endfor %}</div>
+<p class="leg-c"><span><i class="lc"></i>confirmat prin document</span><span><i class="ld"></i>declarat de persoană</span></p>
+<p class="stare-graf" data-stare aria-live="polite">{{legaturi|length}} legături</p>
+<div class="lista" data-legaturi>{% for x in legaturi %}<div class="rand" data-de="{{x.de}}" data-la="{{x.la}}" data-tip="{{x.tip}}" data-fel="{{'d' if x.eticheta=='Declarat' else 'c'}}"><b>{{d.noduri[x.de].nume}} - {{d.noduri[x.la].nume}}</b><div>{{x.text}} {{m.tag(x.eticheta)}}{{m.dovezi(x.dovezi)}}</div></div>{% endfor %}</div></section>
+
+<section id="partide">{{m.sec('partide','Finanțarea partidelor','Din rapoartele financiare ale partidelor la CEC.')}}
+<div class="fise">{% for x in d.partide %}<article class="fisa"><div class="sus"><span>{{x.data}}</span>{{m.tag(x.eticheta)}}</div><h3>{{x.ce}}</h3><p class="gri">{{x.obs}}</p>{{m.dovezi(x.dovezi)}}</article>{% endfor %}</div></section>
+
+<section id="proceduri">{{m.sec('proceduri','Proceduri oficiale','Ce au constatat ANI, Curtea de Conturi și instanțele.')}}
+<div class="lista">{% for x in d.proceduri %}<div class="rand"><b>{{x.unde}}</b><div>{{x.ce}}. {{m.tag(x.eticheta)}}{{m.dovezi(x.dovezi)}}</div></div>{% endfor %}</div></section>
+
+<section id="intrebari">{{m.sec('intrebari','Întrebări și răspunsuri','Trimise persoanei cu 10 zile înainte de publicare. E termenul nostru de replică, nu unul legal. Răspunsurile apar integral.')}}
+<div class="fise">{% for q in d.intrebari %}<article class="fisa"><div class="sus"><span>Trimisă la {{q.trimisa}}</span>{{m.tag('Declarat') if q.raspuns else m.tag('Fără răspuns')}}</div><h3>{{q.intrebare}}</h3>{% if q.raspuns %}<p>„{{q.raspuns}}”</p><p class="gri">Primit la {{q.primit}}.</p>{{m.dovezi(['raspuns | integral'])}}{% else %}<p class="gri">Nu am primit un răspuns până la {{c.actualizat}}.</p>{% endif %}</article>{% endfor %}</div></section>
+
+<section id="cereri">{{m.sec('cereri','Cereri de acces la informație','Termenul legal: 10 zile calendaristice de la înregistrare, plus cel mult 7 dacă prelungirea e anunțată în scris.')}}
+<div class="fise">{% for x in d.cereri %}<article class="fisa"><div class="sus"><span>Înregistrată la {{x.inregistrata}} · termen: {{x.termen}}{{' (prelungit)' if x.prelungita}}</span>{{m.tag(x.stare)}}</div><h3>{{x.ce}}</h3><p>{{x.rezultat}}{% if x.raspuns %} Răspuns primit la {{x.raspuns}}.{% endif %}</p>{{m.dovezi(x.dovezi)}}</article>{% endfor %}</div></section>
+
+<section id="infirmate">{{m.sec('infirmate','Infirmate','Afirmații apărute public, contrazise de un document.')}}
+<div class="fise">{% for x in d.infirmate %}<article class="fisa"><div class="sus"><span>{{x.data}}</span>{{m.tag(x.eticheta)}}</div><h3>{{x.titlu}}</h3><p>{{x.text}}</p>{{m.dovezi(x.dovezi)}}</article>{% endfor %}</div></section>
+
+<section id="schimba">{{m.sec('schimba','Ce ar putea schimba concluziile','Documentele care lipsesc și efectul lor.')}}
+<div class="lista">{% for a,b in d.schimba %}<div class="rand"><b>{{a}}</b><span>{{b}}</span></div>{% endfor %}</div></section>
+
+<section id="istoric">{{m.sec('istoric','Istoric și corecții','Orice schimbare, cu data. Greșelile noastre se corectează aici, la vedere.')}}
+<div class="lista">{% for x in d.istoric %}<div class="rand"><b>{{x.data}} · {{x.tip}}</b><span>{{x.text}}</span></div>{% endfor %}</div></section>
+
+<section id="surse">{{m.sec('surse','Surse',d.surse|length~' de documente fictive. Într-un dosar real, fiecare are copia publică, linkul original, data descărcării și amprenta SHA-256.')}}
+<div class="act" style="margin:0 0 16px"><a class="but" href="date/exemplu-dovezi.csv" download>Afirmații și dovezi (CSV)</a><a class="but" href="date/exemplu-dovezi.json" download>JSON</a></div>
+<details class="pl"><summary>Lista completă a surselor</summary><div><ul class="surse">{% for i,s in d.surse.items() %}<li id="s-{{i}}">{{m.icon(s.tip)}}<div>{{s.titlu}}<small>{{s.emitent}} · {{s.data}} · document fictiv, fără copie</small></div></li>{% endfor %}</ul></div></details>
+<a class="sus-b" href="#sus">Înapoi sus ↑</a></section>
+</main></div>{% endblock %}

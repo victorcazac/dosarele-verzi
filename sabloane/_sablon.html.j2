@@ -1,0 +1,4 @@
+{% extends '_baza.html.j2' %}{% block corp %}
+<header class="antet"><div><p class="fir"><a href="organigrama.html">Organigrama</a> › {{sab.loc}}</p><h1>[Nume Prenume]</h1><p class="func">{{sab.functie}}</p><p class="inainte">Șablon gol: arată ce va conține un profil. Al doilea șablon: <a href="{{sab.alt[0]}}">{{sab.alt[1]}}</a>.</p></div></header>
+<main class="pag" id="continut"><section id="regula"><h2>{{sab.regula[0]}}</h2><p class="sub">{{sab.regula[1]}}</p></section>
+{% for id,t,s,r in sab.sectiuni %}<section id="{{id}}">{{m.sec(id,t,s)}}<div class="lista">{% for a,b in r %}<div class="rand"><b>{{a}}</b><span>{{b}}</span></div>{% endfor %}</div></section>{% endfor %}</main>{% endblock %}

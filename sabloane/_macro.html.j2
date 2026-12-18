@@ -1,0 +1,18 @@
+{%- macro tag(e) -%}
+{%- set k = {'Confirmat':'c','Îndeplinită':'c','Declarat':'d','Infirmat':'i','Neîndeplinită':'i','Calculul redacției':'k'}.get(e,'n') -%}
+{%- set ic = {'c':'M2 6.5l2.5 2.5L10 3','d':'M1 2h10v6H5l-3 3V8H1z','i':'M2.5 2.5l7 7M9.5 2.5l-7 7','k':'M3 1.5h6v9H3zM3 4.5h6','n':'M6 2v5M6 9.3v.7'}[k] -%}
+<span class="tag {{k}}"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="{{ic}}" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>{{e}}</span>
+{%- endmacro -%}
+{%- macro icon(t) -%}
+{%- if t=='registru' -%}<svg class="ic" width="14" height="16" viewBox="0 0 22 26" aria-hidden="true"><path d="M2 2h18v22H2zM2 9h18M2 16h18M9 2v22" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+{%- elif t=='video' -%}<svg class="ic" width="14" height="16" viewBox="0 0 22 26" aria-hidden="true"><path d="M4 4l15 9-15 9z" fill="currentColor"/></svg>
+{%- elif t=='captura' -%}<svg class="ic" width="14" height="16" viewBox="0 0 22 26" aria-hidden="true"><path d="M1 4h20v18H1zM1 19l6-6 4 4 3-3 7 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+{%- else -%}<svg class="ic" width="14" height="16" viewBox="0 0 22 26" aria-hidden="true"><path d="M2 1h12l6 6v18H2z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M0 13h16v8H0z" fill="#b42318"/></svg>{%- endif -%}
+{%- endmacro -%}
+{%- macro dovezi(l) -%}
+{%- if l -%}<span class="dov">{% for x in l %}{% set s = sursa(x) %}<a href="{{baza}}#s-{{s.id}}">{{icon(s.tip)}}<span>{{s.titlu}}, {{s.loc}}</span></a>{% endfor %}</span>{%- endif -%}
+{%- endmacro -%}
+{%- macro sec(id, titlu, sub='') -%}
+<div class="cap"><h2>{{titlu}}</h2><button class="leg" type="button" data-copiaza="{{id}}" aria-label="Copiază linkul secțiunii {{titlu}}">Copiază linkul</button></div>
+{% if sub %}<p class="sub">{{sub}}</p>{% endif %}
+{%- endmacro -%}

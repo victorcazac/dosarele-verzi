@@ -1,0 +1,28 @@
+# Structura instituțiilor, din acte publice (2026). Un nume apare doar unde e publicat oficial.
+- id: mm
+  nume: Ministerul Mediului
+  rol: "Face politica · structura din anexa 2 la HG privind organizarea ministerului (aprilie 2026)"
+  nivele:
+    - {titlu: Conducere, noduri: ["Ministru | Gheorghe Hajder", "Cabinetul ministrului"]}
+    - {titlu: "Secretari de stat și secretariat general", noduri: ["Secretar de stat", "Secretar de stat", "Secretar de stat", "Secretar de stat", "Secretar general", "Secretar general adjunct"]}
+    - {titlu: "Direcții de politici", noduri: ["Direcția coordonare politici publice și integrare europeană", "Direcția politici conservarea naturii și biosecuritate", "Direcția politici protecția aerului atmosferic", "Direcția politici schimbări climatice și bugetare verde", "Direcția politici de prevenire a poluării", "Direcția politici management integrat resurse de apă", "Direcția politici deșeuri și situri contaminate", "Direcția politici substanțe chimice", "Direcția asistență externă și relații internaționale", "Direcția financiar-administrativă"]}
+    - {titlu: "Secții și servicii", mic: true, noduri: ["Statistica de mediu", "Politici forestiere", "Politici cinegetice", "Riscuri de dezastre naturale", "Economie circulară", "Sol și subsol", "Audit intern", "Comunicare cu mass-media", "Secția juridică", "Resurse umane", "Investiții capitale", "Patrimoniu și fond funciar"]}
+    - {titlu: "În subordine și fondate de minister", noduri: ["Autoritate subordonată | Agenția de Mediu | #am", "Autoritate subordonată | Inspectoratul pentru Protecția Mediului | #ipm", "Autoritate subordonată | Agenția „Moldsilva”", "Autoritate subordonată | Agenția Națională de Reglementare a Activităților Nucleare și Radiologice", "Instituție publică | Administrația Națională „Apele Moldovei”", "Instituție publică | Autoritatea de Meteorologie și Monitoring de Mediu", "Instituție publică | Oficiul Național de Implementare a Proiectelor în Domeniul Mediului"]}
+- id: am
+  nume: Agenția de Mediu
+  rol: "Autorizează și aprobă rapoarte · organigrama aprobată prin ordinul directorului nr. 330 din 2026"
+  nivele:
+    - {titlu: Conducere, noduri: ["Director | Nicu Belitei", "Director adjunct", "Director adjunct", "Director adjunct"]}
+    - {titlu: "Direcții de specialitate", noduri: ["Direcția planificare și implementare politici de mediu", "Direcția autorizații de mediu", "Direcția evaluare de mediu", "Direcția managementul deșeurilor și economie circulară", "Direcția substanțe chimice", "Direcția managementul resurselor de apă", "Direcția protecția naturii, biodiversitate și biosecuritate", "Direcția schimbări climatice", "Direcția statistici și raportare de mediu"]}
+    - {titlu: "Geologie (preluată în 2026)", noduri: ["Direcția generală geologie și resurse minerale", "Direcția geologică", "Direcția reglementarea folosirii subsolului", "Informații privind subsolul"]}
+    - {titlu: "Secții și servicii", mic: true, noduri: ["Evaluarea riscurilor de mediu", "Aer și zgomot", "Secția cinegetică", "Secția juridică", "Integritate și securitate", "Front office și help desk", "Resurse umane", "Financiar-administrativă", "Managementul documentelor", "Tehnologia informației", "Comunicare cu mass-media", "Formare profesională"]}
+    - {titlu: Teritorial, noduri: ["Direcția teritorială Nord", "Direcția teritorială Sud"]}
+- id: ipm
+  nume: Inspectoratul pentru Protecția Mediului
+  rol: "Controlează și sancționează · organigrama IPM 2026"
+  nivele:
+    - {titlu: Conducere, noduri: ["Șef Inspectorat | Dorin Poverjuc", "Șef adjunct | Vasile Melnic", "Șef adjunct", "Consiliul de soluționare a disputelor"]}
+    - {titlu: "Direcții de control", noduri: ["Direcția control gestionare deșeuri și substanțe chimice", "Direcția control resurse de apă și aer atmosferic", "Direcția control fond forestier, arii protejate, spații verzi", "Direcția control resurse cinegetice și piscicole", "Secția control geologic și resurse funciare", "Direcția metodologie, evaluarea riscurilor, planificarea controalelor", "Centrul operațional de reacție la incidente de mediu"]}
+    - {titlu: Suport, mic: true, noduri: ["Direcția juridică", "Finanțe și logistică", "Buget și contabilitate", "Resurse umane", "Securitate internă", "Plăți și taxe pentru poluare", "Sinteze și relații cu publicul", "Tehnologia informației", "Managementul documentelor"]}
+    - {titlu: "Direcții regionale", noduri: ["Direcția Nord", "Direcția Centru", "Direcția Sud"]}
+    - {titlu: "Inspecții teritoriale (35)", mic: true, noduri: ["Anenii Noi","Bălți","Basarabeasca","Briceni","Cahul","Călărași","Cantemir","Căușeni","Chișinău","Cimișlia","Criuleni","Dondușeni","Drochia","Dubăsari","Edineț","Fălești","Florești","Glodeni","Hîncești","Ialoveni","Leova","Nisporeni","Ocnița","Orhei","Rezina","Rîșcani","Sîngerei","Soroca","Strășeni","Șoldănești","Ștefan Vodă","Taraclia","Telenești","Ungheni","UTA Găgăuzia"]}

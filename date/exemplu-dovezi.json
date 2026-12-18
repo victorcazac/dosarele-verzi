@@ -1,0 +1,887 @@
+{
+ "nota": "Date fictive",
+ "afirmatii": [
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "A pus online toate rapoartele firmelor, cum promisese la numire.",
+   "eticheta": "Confirmat",
+   "sursa": "Registrul public al rapoartelor",
+   "emitent": "Site-ul agenției (fictiv)",
+   "data_sursei": "18.09.2023",
+   "locul": "pagina registrului"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "A pus online toate rapoartele firmelor, cum promisese la numire.",
+   "eticheta": "Confirmat",
+   "sursa": "Conferința de presă la numire",
+   "emitent": "Înregistrare video",
+   "data_sursei": "15.03.2023",
+   "locul": "min. 04:12"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "A lansat registrul electronic al deșeurilor periculoase în noiembrie 2024.",
+   "eticheta": "Confirmat",
+   "sursa": "Registrul electronic al deșeurilor periculoase",
+   "emitent": "Site-ul agenției (fictiv)",
+   "data_sursei": "20.11.2024",
+   "locul": "pagina registrului"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "Sub conducerea lui, agenția a închis 3 depozite neautorizate în nord și a recuperat 1,4 mil. lei prejudiciu de mediu.",
+   "eticheta": "Confirmat",
+   "sursa": "Trei hotărâri privind depozitele din nord",
+   "emitent": "Instanța (fictivă)",
+   "data_sursei": "2024-2025",
+   "locul": "dispozitivele"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "Sub conducerea lui, agenția a închis 3 depozite neautorizate în nord și a recuperat 1,4 mil. lei prejudiciu de mediu.",
+   "eticheta": "Confirmat",
+   "sursa": "Rapoartele anuale ale agenției, 2020-2025",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "2021-2026",
+   "locul": "raportul 2025, p. 31"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "S-a opus în scris proiectului care reducea amenzile pentru depozitare ilegală.",
+   "eticheta": "Confirmat",
+   "sursa": "Avizul negativ la proiectul privind amenzile",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "16.10.2025",
+   "locul": "p. 1-2"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "A condus asociația firmelor de reciclare până cu o zi înainte de numire. Acum conduce agenția care le aprobă rapoartele.",
+   "eticheta": "Confirmat",
+   "sursa": "Asociația „Reciclatorii Uniți”: extras și statut",
+   "emitent": "Registrul de stat",
+   "data_sursei": "01.11.2026",
+   "locul": "conducere, rândul 3"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "A condus asociația firmelor de reciclare până cu o zi înainte de numire. Acum conduce agenția care le aprobă rapoartele.",
+   "eticheta": "Confirmat",
+   "sursa": "Ordinul ministrului nr. 77/2023",
+   "emitent": "Ministerul (fictiv)",
+   "data_sursei": "13.03.2023",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "A aprobat raportul „VerdeCiclu” pentru 2023 la trei luni după un control care nu găsise depozitul declarat.",
+   "eticheta": "Confirmat",
+   "sursa": "Scrisoarea nr. 14/990",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "18.06.2024",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "A aprobat raportul „VerdeCiclu” pentru 2023 la trei luni după un control care nu găsise depozitul declarat.",
+   "eticheta": "Confirmat",
+   "sursa": "Actul de control din 12.03.2024",
+   "emitent": "Inspecția (fictivă)",
+   "data_sursei": "12.03.2024",
+   "locul": "p. 3, pct. 4"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "Soția deține 50% din „EcoArc Logistic”, firmă care a câștigat un contract al agenției în 2024, ca singur ofertant.",
+   "eticheta": "Confirmat",
+   "sursa": "Extras din Registrul de stat: EcoArc Logistic",
+   "emitent": "Registrul de stat",
+   "data_sursei": "01.11.2026",
+   "locul": "fondatori"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "Soția deține 50% din „EcoArc Logistic”, firmă care a câștigat un contract al agenției în 2024, ca singur ofertant.",
+   "eticheta": "Confirmat",
+   "sursa": "Contractul 0412 și caietul de sarcini",
+   "emitent": "MTender",
+   "data_sursei": "05.11.2024",
+   "locul": "p. 1 și 9"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "Are 30% din „Recicla Consult”, care a depus 4 dosare de autorizare la agenția pe care o conduce.",
+   "eticheta": "Confirmat",
+   "sursa": "Extras din Registrul de stat: Recicla Consult",
+   "emitent": "Registrul de stat",
+   "data_sursei": "01.11.2026",
+   "locul": "fondatori"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "Are 30% din „Recicla Consult”, care a depus 4 dosare de autorizare la agenția pe care o conduce.",
+   "eticheta": "Confirmat",
+   "sursa": "Declarația ANI pentru 2025",
+   "emitent": "Portalul declarațiilor ANI",
+   "data_sursei": "29.03.2026",
+   "locul": "secțiunea interese"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "În 2024 familia a dobândit bunuri cu 612.000 lei peste veniturile și creditele declarate în acel an. El spune că diferența vine dintr-o donație pe care nu a declarat-o.",
+   "eticheta": "Calculul redacției",
+   "sursa": "Declarația ANI pentru 2024",
+   "emitent": "Portalul declarațiilor ANI",
+   "data_sursei": "30.03.2025",
+   "locul": "venituri, bunuri, datorii"
+  },
+  {
+   "sectiune": "afirmatii",
+   "afirmatie": "În 2024 familia a dobândit bunuri cu 612.000 lei peste veniturile și creditele declarate în acel an. El spune că diferența vine dintr-o donație pe care nu a declarat-o.",
+   "eticheta": "Calculul redacției",
+   "sursa": "Răspunsul lui Corneliu Brumaru, integral",
+   "emitent": "Persoana vizată",
+   "data_sursei": "20.10.2026",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "media",
+   "afirmatie": "Anunță că registrul rapoartelor va include și actele de control.",
+   "eticheta": "",
+   "sursa": "Postarea din 09.11.2026",
+   "emitent": "Pagina oficială a agenției",
+   "data_sursei": "09.11.2026",
+   "locul": "postarea, captură"
+  },
+  {
+   "sectiune": "media",
+   "afirmatie": "Explică de ce a dat aviz negativ proiectului care reducea amenzile.",
+   "eticheta": "",
+   "sursa": "Știrea din 16.10.2025",
+   "emitent": "Portal de știri (exemplu)",
+   "data_sursei": "16.10.2025",
+   "locul": "captura 1"
+  },
+  {
+   "sectiune": "media",
+   "afirmatie": "Explică de ce a dat aviz negativ proiectului care reducea amenzile.",
+   "eticheta": "",
+   "sursa": "Avizul negativ la proiectul privind amenzile",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "16.10.2025",
+   "locul": "p. 1-2"
+  },
+  {
+   "sectiune": "media",
+   "afirmatie": "Articol despre cota din Recicla Consult și despre contractul 0388.",
+   "eticheta": "",
+   "sursa": "Articolul din 12.05.2025",
+   "emitent": "Publicație de investigații (exemplu)",
+   "data_sursei": "12.05.2025",
+   "locul": "capturi 1-3"
+  },
+  {
+   "sectiune": "media",
+   "afirmatie": "Articol despre cota din Recicla Consult și despre contractul 0388.",
+   "eticheta": "",
+   "sursa": "Extras din Registrul de stat: Recicla Consult",
+   "emitent": "Registrul de stat",
+   "data_sursei": "01.11.2026",
+   "locul": "fondatori"
+  },
+  {
+   "sectiune": "media",
+   "afirmatie": "Articol despre cota din Recicla Consult și despre contractul 0388.",
+   "eticheta": "",
+   "sursa": "Contractul 0388",
+   "emitent": "MTender",
+   "data_sursei": "14.03.2025",
+   "locul": "p. 9, semnături"
+  },
+  {
+   "sectiune": "media",
+   "afirmatie": "Reportaj despre depozitele neautorizate din sud.",
+   "eticheta": "",
+   "sursa": "Reportajul din 03.02.2025",
+   "emitent": "Emisiune de investigații (exemplu)",
+   "data_sursei": "03.02.2025",
+   "locul": "min. 08:15"
+  },
+  {
+   "sectiune": "media",
+   "afirmatie": "Promite registrul electronic al deșeurilor periculoase.",
+   "eticheta": "",
+   "sursa": "Ședința publică a ministerului",
+   "emitent": "Înregistrare video",
+   "data_sursei": "22.01.2024",
+   "locul": "min. 37:18"
+  },
+  {
+   "sectiune": "media",
+   "afirmatie": "Comunicat video: depozitele din sud, închise până în 2025.",
+   "eticheta": "",
+   "sursa": "Comunicat video al agenției",
+   "emitent": "Înregistrare video",
+   "data_sursei": "06.06.2023",
+   "locul": "min. 01:05"
+  },
+  {
+   "sectiune": "media",
+   "afirmatie": "Promite un control pe an la fiecare firmă care raportează ținte.",
+   "eticheta": "",
+   "sursa": "Interviu TV",
+   "emitent": "Înregistrare video",
+   "data_sursei": "18.04.2023",
+   "locul": "min. 12:40"
+  },
+  {
+   "sectiune": "media",
+   "afirmatie": "Promite publicarea tuturor rapoartelor firmelor.",
+   "eticheta": "",
+   "sursa": "Conferința de presă la numire",
+   "emitent": "Înregistrare video",
+   "data_sursei": "15.03.2023",
+   "locul": "min. 04:12"
+  },
+  {
+   "sectiune": "promisiuni",
+   "afirmatie": "Toate rapoartele firmelor vor fi publice online.",
+   "eticheta": "Îndeplinită",
+   "sursa": "Conferința de presă la numire",
+   "emitent": "Înregistrare video",
+   "data_sursei": "15.03.2023",
+   "locul": "min. 04:12"
+  },
+  {
+   "sectiune": "promisiuni",
+   "afirmatie": "Toate rapoartele firmelor vor fi publice online.",
+   "eticheta": "Îndeplinită",
+   "sursa": "Registrul public al rapoartelor",
+   "emitent": "Site-ul agenției (fictiv)",
+   "data_sursei": "18.09.2023",
+   "locul": "pagina registrului"
+  },
+  {
+   "sectiune": "promisiuni",
+   "afirmatie": "Control la fiecare firmă care raportează ținte, o dată pe an.",
+   "eticheta": "Parțial",
+   "sursa": "Interviu TV",
+   "emitent": "Înregistrare video",
+   "data_sursei": "18.04.2023",
+   "locul": "min. 12:40"
+  },
+  {
+   "sectiune": "promisiuni",
+   "afirmatie": "Control la fiecare firmă care raportează ținte, o dată pe an.",
+   "eticheta": "Parțial",
+   "sursa": "Registrul de stat al controalelor, extras 2023-2025",
+   "emitent": "Registrul controalelor",
+   "data_sursei": "01.11.2026",
+   "locul": "rândurile 1-96"
+  },
+  {
+   "sectiune": "promisiuni",
+   "afirmatie": "Închidem depozitele neautorizate din sud până în 2025.",
+   "eticheta": "Neîndeplinită",
+   "sursa": "Comunicat video al agenției",
+   "emitent": "Înregistrare video",
+   "data_sursei": "06.06.2023",
+   "locul": "min. 01:05"
+  },
+  {
+   "sectiune": "promisiuni",
+   "afirmatie": "Închidem depozitele neautorizate din sud până în 2025.",
+   "eticheta": "Neîndeplinită",
+   "sursa": "Lista depozitelor neautorizate active",
+   "emitent": "Inspecția (fictivă)",
+   "data_sursei": "31.12.2025",
+   "locul": "p. 2"
+  },
+  {
+   "sectiune": "promisiuni",
+   "afirmatie": "Registru electronic al deșeurilor periculoase.",
+   "eticheta": "Îndeplinită",
+   "sursa": "Ședința publică a ministerului",
+   "emitent": "Înregistrare video",
+   "data_sursei": "22.01.2024",
+   "locul": "min. 37:18"
+  },
+  {
+   "sectiune": "promisiuni",
+   "afirmatie": "Registru electronic al deșeurilor periculoase.",
+   "eticheta": "Îndeplinită",
+   "sursa": "Registrul electronic al deșeurilor periculoase",
+   "emitent": "Site-ul agenției (fictiv)",
+   "data_sursei": "20.11.2024",
+   "locul": "pagina registrului"
+  },
+  {
+   "sectiune": "cronologie",
+   "afirmatie": "Șef secție autorizări la agenție",
+   "eticheta": "",
+   "sursa": "Declarații ANI 2015-2018",
+   "emitent": "Portalul declarațiilor ANI",
+   "data_sursei": "2015-2018",
+   "locul": "funcția"
+  },
+  {
+   "sectiune": "cronologie",
+   "afirmatie": "Semnează autorizația inițială pentru „VerdeCiclu”",
+   "eticheta": "",
+   "sursa": "Autorizația nr. 211/2016",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "12.04.2016",
+   "locul": "p. 2"
+  },
+  {
+   "sectiune": "cronologie",
+   "afirmatie": "Director executiv, Asociația „Reciclatorii Uniți”",
+   "eticheta": "",
+   "sursa": "Asociația „Reciclatorii Uniți”: extras și statut",
+   "emitent": "Registrul de stat",
+   "data_sursei": "01.11.2026",
+   "locul": "statut, art. 2"
+  },
+  {
+   "sectiune": "cronologie",
+   "afirmatie": "Numit director general al agenției",
+   "eticheta": "",
+   "sursa": "Ordinul ministrului nr. 77/2023",
+   "emitent": "Ministerul (fictiv)",
+   "data_sursei": "13.03.2023",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "cronologie",
+   "afirmatie": "Soția devine asociată 50% la „EcoArc Logistic”",
+   "eticheta": "",
+   "sursa": "Extras din Registrul de stat: EcoArc Logistic",
+   "emitent": "Registrul de stat",
+   "data_sursei": "01.11.2026",
+   "locul": "fondatori"
+  },
+  {
+   "sectiune": "cronologie",
+   "afirmatie": "Soția devine asociată 50% la „EcoArc Logistic”",
+   "eticheta": "",
+   "sursa": "Raportul VerdeCiclu pentru 2024",
+   "emitent": "VerdeCiclu SRL",
+   "data_sursei": "28.04.2025",
+   "locul": "anexa 2"
+  },
+  {
+   "sectiune": "cronologie",
+   "afirmatie": "Controlul inspecției nu găsește depozitul declarat de „VerdeCiclu”",
+   "eticheta": "",
+   "sursa": "Actul de control din 12.03.2024",
+   "emitent": "Inspecția (fictivă)",
+   "data_sursei": "12.03.2024",
+   "locul": "p. 3, pct. 4"
+  },
+  {
+   "sectiune": "cronologie",
+   "afirmatie": "Aprobă raportul „VerdeCiclu” pentru 2023",
+   "eticheta": "",
+   "sursa": "Scrisoarea nr. 14/990",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "18.06.2024",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "cronologie",
+   "afirmatie": "Familia cumpără o casă și o mașină",
+   "eticheta": "",
+   "sursa": "Declarația ANI pentru 2024",
+   "emitent": "Portalul declarațiilor ANI",
+   "data_sursei": "30.03.2025",
+   "locul": "bunuri, datorii"
+  },
+  {
+   "sectiune": "competente",
+   "afirmatie": "Autorizații, scrisorile de aprobare sau respingere a rapoartelor, ordine interne, contracte de achiziții.",
+   "eticheta": "",
+   "sursa": "Regulamentul agenției",
+   "emitent": "Ministerul (fictiv)",
+   "data_sursei": "19.01.2022",
+   "locul": "pct. 14-17"
+  },
+  {
+   "sectiune": "competente",
+   "afirmatie": "Controalele la firme. Le face inspecția; agenția doar le poate solicita.",
+   "eticheta": "",
+   "sursa": "Regulamentul agenției",
+   "emitent": "Ministerul (fictiv)",
+   "data_sursei": "19.01.2022",
+   "locul": "pct. 22"
+  },
+  {
+   "sectiune": "competente",
+   "afirmatie": "Din 03.02.2025, contractele sub 1 mil. lei le semnează directorul adjunct.",
+   "eticheta": "",
+   "sursa": "Ordinul de delegare nr. 41/2025",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "03.02.2025",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "competente",
+   "afirmatie": "Președinte al comisiei de evaluare a rapoartelor, din 2023.",
+   "eticheta": "",
+   "sursa": "Ordinul nr. 112/2023",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "02.05.2023",
+   "locul": "pct. 3"
+  },
+  {
+   "sectiune": "competente",
+   "afirmatie": "Agenția a răspuns că nu are declarații de abținere ale directorului.",
+   "eticheta": "",
+   "sursa": "Cererea nr. 2, prelungirea și răspunsul",
+   "emitent": "Corespondență",
+   "data_sursei": "20.08.2026",
+   "locul": "răspunsul, p. 1"
+  },
+  {
+   "sectiune": "interese",
+   "afirmatie": "Director executiv, salariat",
+   "eticheta": "",
+   "sursa": "Declarația ANI la numire, pentru 2022",
+   "emitent": "Portalul declarațiilor ANI",
+   "data_sursei": "12.04.2023",
+   "locul": "funcții"
+  },
+  {
+   "sectiune": "interese",
+   "afirmatie": "Director executiv, salariat",
+   "eticheta": "",
+   "sursa": "Asociația „Reciclatorii Uniți”: extras și statut",
+   "emitent": "Registrul de stat",
+   "data_sursei": "01.11.2026",
+   "locul": "conducere, rândul 3"
+  },
+  {
+   "sectiune": "interese",
+   "afirmatie": "Asociat 30%",
+   "eticheta": "",
+   "sursa": "Extras din Registrul de stat: Recicla Consult",
+   "emitent": "Registrul de stat",
+   "data_sursei": "01.11.2026",
+   "locul": "fondatori"
+  },
+  {
+   "sectiune": "interese",
+   "afirmatie": "Asociat 30%",
+   "eticheta": "",
+   "sursa": "Declarația ANI pentru 2025",
+   "emitent": "Portalul declarațiilor ANI",
+   "data_sursei": "29.03.2026",
+   "locul": "interese"
+  },
+  {
+   "sectiune": "interese",
+   "afirmatie": "Membru",
+   "eticheta": "",
+   "sursa": "Declarația ANI pentru 2025",
+   "emitent": "Portalul declarațiilor ANI",
+   "data_sursei": "29.03.2026",
+   "locul": "interese"
+  },
+  {
+   "sectiune": "acte",
+   "afirmatie": "Raport 2023 aprobat: „ținta realizată”",
+   "eticheta": "De clarificat",
+   "sursa": "Scrisoarea nr. 14/990",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "18.06.2024",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "acte",
+   "afirmatie": "Firma intră în lista transportatorilor autorizați",
+   "eticheta": "De clarificat",
+   "sursa": "Ordinul nr. 203/2024",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "11.09.2024",
+   "locul": "anexa, rândul 18"
+  },
+  {
+   "sectiune": "acte",
+   "afirmatie": "Firma intră în lista transportatorilor autorizați",
+   "eticheta": "De clarificat",
+   "sursa": "Cererea nr. 2, prelungirea și răspunsul",
+   "emitent": "Corespondență",
+   "data_sursei": "20.08.2026",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "acte",
+   "afirmatie": "Raport 2023 respins: „documente insuficiente”",
+   "eticheta": "",
+   "sursa": "Scrisoarea nr. 14/2210",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "02.12.2024",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "acte",
+   "afirmatie": "Raport 2024 aprobat",
+   "eticheta": "",
+   "sursa": "Scrisoarea nr. 14/1045",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "17.06.2025",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "acte",
+   "afirmatie": "Raport 2022 aprobat: „ținta realizată”",
+   "eticheta": "",
+   "sursa": "Scrisoarea nr. 14/1180",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "20.06.2023",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "acte",
+   "afirmatie": "Prima autorizație de colectare a firmei",
+   "eticheta": "",
+   "sursa": "Autorizația nr. 211/2016",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "12.04.2016",
+   "locul": "p. 2"
+  },
+  {
+   "sectiune": "bunuri",
+   "afirmatie": "Skoda Octavia 2015",
+   "eticheta": "De clarificat",
+   "sursa": "Declarația ANI pentru 2023",
+   "emitent": "Portalul declarațiilor ANI",
+   "data_sursei": "28.03.2024",
+   "locul": "vehicule"
+  },
+  {
+   "sectiune": "bunuri",
+   "afirmatie": "Skoda Octavia 2015",
+   "eticheta": "De clarificat",
+   "sursa": "Declarația ANI pentru 2024",
+   "emitent": "Portalul declarațiilor ANI",
+   "data_sursei": "30.03.2025",
+   "locul": "vehicule"
+  },
+  {
+   "sectiune": "bunuri",
+   "afirmatie": "600.000 lei de la socri, 2024",
+   "eticheta": "Declarat",
+   "sursa": "Răspunsul lui Corneliu Brumaru, integral",
+   "emitent": "Persoana vizată",
+   "data_sursei": "20.10.2026",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "bunuri",
+   "afirmatie": "Nimic declarat",
+   "eticheta": "Confirmat",
+   "sursa": "Declarația ANI pentru 2025",
+   "emitent": "Portalul declarațiilor ANI",
+   "data_sursei": "29.03.2026",
+   "locul": "folosință"
+  },
+  {
+   "sectiune": "bunuri",
+   "afirmatie": "Nimic declarat",
+   "eticheta": "Confirmat",
+   "sursa": "Declarația ANI pentru 2024",
+   "emitent": "Portalul declarațiilor ANI",
+   "data_sursei": "30.03.2025",
+   "locul": "datorii"
+  },
+  {
+   "sectiune": "achizitii",
+   "afirmatie": "Transportul deșeurilor periculoase confiscate, 1,9 mil. lei",
+   "eticheta": "",
+   "sursa": "Contractul 0412 și caietul de sarcini",
+   "emitent": "MTender",
+   "data_sursei": "05.11.2024",
+   "locul": "p. 1 și 9"
+  },
+  {
+   "sectiune": "achizitii",
+   "afirmatie": "Mentenanța registrului electronic, 640.000 lei",
+   "eticheta": "",
+   "sursa": "Contractul 0388",
+   "emitent": "MTender",
+   "data_sursei": "14.03.2025",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "achizitii",
+   "afirmatie": "Mentenanța registrului electronic, 640.000 lei",
+   "eticheta": "",
+   "sursa": "Ordinul de delegare nr. 41/2025",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "03.02.2025",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "partide",
+   "afirmatie": "„VerdeCiclu” SRL a donat 50.000 lei Partidului [X] (fictiv)",
+   "eticheta": "Confirmat",
+   "sursa": "Raportul financiar al Partidului [X] pentru 2022",
+   "emitent": "CEC",
+   "data_sursei": "2023",
+   "locul": "p. 12, rândul 40"
+  },
+  {
+   "sectiune": "partide",
+   "afirmatie": "„VerdeCiclu” SRL a donat 50.000 lei Partidului [X] (fictiv)",
+   "eticheta": "Confirmat",
+   "sursa": "Ordinul ministrului nr. 77/2023",
+   "emitent": "Ministerul (fictiv)",
+   "data_sursei": "13.03.2023",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "proceduri",
+   "afirmatie": "Nicio procedură deschisă și niciun act de constatare la 06.11.2026",
+   "eticheta": "Confirmat",
+   "sursa": "Răspunsul ANI privind sesizările",
+   "emitent": "ANI",
+   "data_sursei": "06.11.2026",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "proceduri",
+   "afirmatie": "Auditul pentru 2024: 4 constatări la achizițiile agenției, inclusiv contractul 0412",
+   "eticheta": "Confirmat",
+   "sursa": "Auditul agenției pentru 2024",
+   "emitent": "Curtea de Conturi (exemplu)",
+   "data_sursei": "10.09.2025",
+   "locul": "p. 18-21"
+  },
+  {
+   "sectiune": "proceduri",
+   "afirmatie": "41% din amenzile contestate în 2023-2025 au fost anulate. Motivul cel mai frecvent: vicii de procedură",
+   "eticheta": "Confirmat",
+   "sursa": "Rapoartele anuale ale agenției, 2020-2025",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "2021-2026",
+   "locul": "raportul 2025, p. 44"
+  },
+  {
+   "sectiune": "cereri",
+   "afirmatie": "Lista controalelor solicitate în 2023-2025, pe firme",
+   "eticheta": "Răspuns în termen",
+   "sursa": "Cererea nr. 1 și răspunsul agenției",
+   "emitent": "Corespondență",
+   "data_sursei": "12.08.2026",
+   "locul": "p. 1-4"
+  },
+  {
+   "sectiune": "cereri",
+   "afirmatie": "Declarațiile de abținere ale directorului",
+   "eticheta": "Răspuns în termen",
+   "sursa": "Cererea nr. 2, prelungirea și răspunsul",
+   "emitent": "Corespondență",
+   "data_sursei": "20.08.2026",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "cereri",
+   "afirmatie": "Ordinele de numire din 2023",
+   "eticheta": "Termen depășit",
+   "sursa": "Cererea nr. 3, cu numărul de înregistrare",
+   "emitent": "Corespondență",
+   "data_sursei": "05.10.2026",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "cereri",
+   "afirmatie": "Registrul de intrare al agenției, martie - iunie 2024",
+   "eticheta": "În termen",
+   "sursa": "Cererea nr. 4, cu numărul de înregistrare",
+   "emitent": "Corespondență",
+   "data_sursei": "02.12.2026",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "infirmate",
+   "afirmatie": "„Directorul a semnat contractul 0388”",
+   "eticheta": "Infirmat",
+   "sursa": "Articolul din 12.05.2025",
+   "emitent": "Publicație de investigații (exemplu)",
+   "data_sursei": "12.05.2025",
+   "locul": "captura 2"
+  },
+  {
+   "sectiune": "infirmate",
+   "afirmatie": "„Directorul a semnat contractul 0388”",
+   "eticheta": "Infirmat",
+   "sursa": "Contractul 0388",
+   "emitent": "MTender",
+   "data_sursei": "14.03.2025",
+   "locul": "p. 9, semnături"
+  },
+  {
+   "sectiune": "infirmate",
+   "afirmatie": "„Directorul a semnat contractul 0388”",
+   "eticheta": "Infirmat",
+   "sursa": "Ordinul de delegare nr. 41/2025",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "03.02.2025",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "Căsătoriți. Declarația de avere e comună.",
+   "eticheta": "Confirmat",
+   "sursa": "Declarația ANI pentru 2024",
+   "emitent": "Portalul declarațiilor ANI",
+   "data_sursei": "30.03.2025",
+   "locul": "familie"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "Asociată 50% din 05.02.2024.",
+   "eticheta": "Confirmat",
+   "sursa": "Extras din Registrul de stat: EcoArc Logistic",
+   "emitent": "Registrul de stat",
+   "data_sursei": "01.11.2026",
+   "locul": "fondatori"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "El spune că i-au donat 600.000 lei în 2024. Donația nu apare în declarația pentru 2024.",
+   "eticheta": "Declarat",
+   "sursa": "Răspunsul lui Corneliu Brumaru, integral",
+   "emitent": "Persoana vizată",
+   "data_sursei": "20.10.2026",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "El spune că i-au donat 600.000 lei în 2024. Donația nu apare în declarația pentru 2024.",
+   "eticheta": "Declarat",
+   "sursa": "Declarația ANI pentru 2024",
+   "emitent": "Portalul declarațiilor ANI",
+   "data_sursei": "30.03.2025",
+   "locul": "donații"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "A numit-o șefa Direcției rapoarte în 2023.",
+   "eticheta": "Confirmat",
+   "sursa": "Ordinul nr. 112/2023",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "02.05.2023",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "Juristă în 2019-2022, când el conducea asociația.",
+   "eticheta": "Confirmat",
+   "sursa": "Declarația ANI a Elenei Vârlan, 2022",
+   "emitent": "Portalul declarațiilor ANI",
+   "data_sursei": "20.07.2023",
+   "locul": "funcții"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "Director executiv din 2018 până la 13.03.2023.",
+   "eticheta": "Confirmat",
+   "sursa": "Asociația „Reciclatorii Uniți”: extras și statut",
+   "emitent": "Registrul de stat",
+   "data_sursei": "01.11.2026",
+   "locul": "conducere, rândul 3"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "Asociat 30% din 2020.",
+   "eticheta": "Confirmat",
+   "sursa": "Extras din Registrul de stat: Recicla Consult",
+   "emitent": "Registrul de stat",
+   "data_sursei": "01.11.2026",
+   "locul": "fondatori"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "Membru fondator al asociației.",
+   "eticheta": "Confirmat",
+   "sursa": "Asociația „Reciclatorii Uniți”: extras și statut",
+   "emitent": "Registrul de stat",
+   "data_sursei": "01.11.2026",
+   "locul": "statut, art. 2"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "Transportă deșeuri pentru VerdeCiclu.",
+   "eticheta": "Confirmat",
+   "sursa": "Raportul VerdeCiclu pentru 2024",
+   "emitent": "VerdeCiclu SRL",
+   "data_sursei": "28.04.2025",
+   "locul": "anexa 2"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "Donație de 50.000 lei la 11.12.2022.",
+   "eticheta": "Confirmat",
+   "sursa": "Raportul financiar al Partidului [X] pentru 2022",
+   "emitent": "CEC",
+   "data_sursei": "2023",
+   "locul": "p. 12, rândul 40"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "A semnat 4 acte despre firmă: Scrisoarea nr. 14/990 (18.06.2024), Scrisoarea nr. 14/1045 (17.06.2025), Scrisoarea nr. 14/1180 (20.06.2023), Autorizația nr. 211 (12.04.2016).",
+   "eticheta": "Confirmat",
+   "sursa": "Scrisoarea nr. 14/990",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "18.06.2024",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "A semnat 4 acte despre firmă: Scrisoarea nr. 14/990 (18.06.2024), Scrisoarea nr. 14/1045 (17.06.2025), Scrisoarea nr. 14/1180 (20.06.2023), Autorizația nr. 211 (12.04.2016).",
+   "eticheta": "Confirmat",
+   "sursa": "Scrisoarea nr. 14/1045",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "17.06.2025",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "A semnat 4 acte despre firmă: Scrisoarea nr. 14/990 (18.06.2024), Scrisoarea nr. 14/1045 (17.06.2025), Scrisoarea nr. 14/1180 (20.06.2023), Autorizația nr. 211 (12.04.2016).",
+   "eticheta": "Confirmat",
+   "sursa": "Scrisoarea nr. 14/1180",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "20.06.2023",
+   "locul": "p. 1"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "A semnat 4 acte despre firmă: Scrisoarea nr. 14/990 (18.06.2024), Scrisoarea nr. 14/1045 (17.06.2025), Scrisoarea nr. 14/1180 (20.06.2023), Autorizația nr. 211 (12.04.2016).",
+   "eticheta": "Confirmat",
+   "sursa": "Autorizația nr. 211/2016",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "12.04.2016",
+   "locul": "p. 2"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "A semnat un act despre firmă: Ordinul nr. 203 (11.09.2024).",
+   "eticheta": "Confirmat",
+   "sursa": "Ordinul nr. 203/2024",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "11.09.2024",
+   "locul": "anexa, rândul 18"
+  },
+  {
+   "sectiune": "legaturi",
+   "afirmatie": "A semnat un act despre firmă: Scrisoarea nr. 14/2210 (02.12.2024).",
+   "eticheta": "Confirmat",
+   "sursa": "Scrisoarea nr. 14/2210",
+   "emitent": "Agenția (fictivă)",
+   "data_sursei": "02.12.2024",
+   "locul": "p. 1"
+  }
+ ]
+}

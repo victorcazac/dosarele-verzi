@@ -2,118 +2,35 @@
 <html lang="ro">
 <head>
 <meta charset="utf-8">
-<title>Organigrama - Dosarele Verzi</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<style>x-dc{display:none}</style>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#f3f6f4}
-a{color:#0e4d3a}a:hover{color:#0f1a17}
-</style>
-
-<script src="support.js"></script>
-<style>@media (max-width:760px){[style*="grid-template-columns"]{grid-template-columns:1fr !important}table{display:block;overflow-x:auto}h1{font-size:34px !important}}</style>
+<title>Cine decide, cine autorizează, cine controlează - Dosarele Verzi</title>
+<meta name="description" content="Structura Ministerului Mediului, a Agenției de Mediu și a Inspectoratului pentru Protecția Mediului, din acte publice.">
+<link rel="canonical" href="https://victorcazac.github.io/dosarele-verzi/organigrama.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_MD">
+<meta property="og:site_name" content="Dosarele Verzi">
+<meta property="og:title" content="Cine decide, cine autorizează, cine controlează">
+<meta property="og:description" content="Structura Ministerului Mediului, a Agenției de Mediu și a Inspectoratului pentru Protecția Mediului, din acte publice.">
+<meta property="og:url" content="https://victorcazac.github.io/dosarele-verzi/organigrama.html">
+<meta property="og:image" content="https://victorcazac.github.io/dosarele-verzi/img/acasa-link.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cine decide, cine autorizează, cine controlează. Structura Ministerului Mediului, a Agenției de Mediu și a Inspectoratului pentru Protecția Mediului, din acte publice.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/semn.svg" type="image/svg+xml">
+<link rel="preload" href="fonturi/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
-<script src="enhance.js"></script>
+<script src="site.js" defer></script>
 </head>
-<body>
-<x-dc></x-dc>
-<template id="dc-root"><div style="background:#fbecc8;color:#6b4100;padding:10px 24px;font:600 15px Onest,Arial,sans-serif;text-align:center">Prototip. Structura instituțiilor e cea reală din 2026; profilurile sunt goale sau fictive. Nimic de aici nu e o acuzație.</div>
-
-<div style="font-family: 'Onest', Arial, sans-serif; color: #0f1a17; background: #f3f6f4; min-height: 100vh">
-
-<nav style="background: #0f1a17; color: #fff; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center">
-<a href="index.html" style="color: #fff; font-family: 'Onest', Arial, sans-serif; font-weight: 700; font-size: 20px; text-decoration: none; margin-right: auto">Dosarele Verzi</a>
-<a href="index.html" style="color: #fff; font-size: 15px">Statistici</a>
-<a href="organigrama.html" style="color: #fff; font-size: 15px; font-weight: 700">Organigrama</a>
-<a href="profil-ministru.html" style="color: #fff; font-size: 15px">Profiluri</a>
-<a href="dosar-exemplu.html" style="color: #fff; font-size: 15px">Exemplu de dosar</a>
-<a href="trimite.html" style="color: #0f1a17; background: #9fd8b4; padding: 10px 16px; font-weight: 700; font-size: 15px; text-decoration: none">Trimite dovezi</a>
-</nav>
-
-<header style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 20px">
-<h1 style="margin: 0; font-family: 'Onest', Arial, sans-serif; font-size: 44px; line-height: 1.05">Organigrama: cine decide, cine autorizează, cine controlează</h1>
-<p style="margin: 14px 0 0; font-size: 17px; max-width: 760px">Structura e cea aprobată public (HG 2026 și organigramele instituțiilor). Fiecare căsuță duce la profilul persoanei. Culoarea arată stadiul verificării.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px">
-<button style="font: inherit; font-size: 15px; padding: 10px 14px; border: 1px solid #0f1a17; background: #0f1a17; color: #fff">Toți</button>
-<button style="font: inherit; font-size: 15px; padding: 10px 14px; border: 1px solid #0f1a17; background: #fff; color: #0f1a17">Cu nepotriviri documentate</button>
-<button style="font: inherit; font-size: 15px; padding: 10px 14px; border: 1px solid #0f1a17; background: #fff; color: #0f1a17">Cu întrebări fără răspuns</button>
-<button style="font: inherit; font-size: 15px; padding: 10px 14px; border: 1px solid #0f1a17; background: #fff; color: #0f1a17">Plecați la entități controlate</button>
-<button style="font: inherit; font-size: 15px; padding: 10px 14px; border: 1px solid #0f1a17; background: #fff; color: #0f1a17">Legături între oameni</button>
-</div>
-</header>
-
-<template data-for="{{inst}}" data-as="ins">
-<section id="{{ins.id}}" style="max-width: 1200px; margin: 0 auto; padding: 24px">
-<div style="background: #fff; border: 1px solid #d3dcd7; padding: 24px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: baseline">
-<h2 style="margin: 0; font-family: 'Onest', Arial, sans-serif; font-size: 30px">{{ins.nume}}</h2>
-<span style="font-size: 14px; color: #4b5a55">{{ins.rol}}</span>
-</div>
-<template data-for="{{ins.nivele}}" data-as="niv">
-<div style="margin-top: 20px">
-<p style="margin: 0 0 8px; font-size: 13px; font-weight: 700; color: #0e4d3a">{{niv.titlu}}</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: {{niv.align}}">
-<template data-for="{{niv.noduri}}" data-as="n">
-<a href="{{n.href}}" style="display: block; width: {{n.w}}; padding: 10px 12px; background: #f3f6f4; border: 1px solid #d3dcd7; border-top: 5px solid {{n.c}}; text-decoration: none; color: #0f1a17">
-<span style="display: block; font-size: 13px; color: #4b5a55">{{n.rol}}</span>
-<span style="display: block; font-size: 15px; font-weight: 700; margin-top: 2px">{{n.nume}}</span>
-</a>
-</template>
-</div>
-</div>
-</template>
-</div>
-</section>
-</template>
-
-<section style="max-width: 1200px; margin: 0 auto; padding: 8px 24px 48px">
-<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px">
-<span><span style="display: inline-block; width: 12px; height: 12px; background: #0e4d3a; margin-right: 6px"></span>Verificat, fără observații</span>
-<span><span style="display: inline-block; width: 12px; height: 12px; background: #d9a441; margin-right: 6px"></span>Neclarități, întrebare trimisă</span>
-<span><span style="display: inline-block; width: 12px; height: 12px; background: #b4232a; margin-right: 6px"></span>Nepotriviri documentate</span>
-<span><span style="display: inline-block; width: 12px; height: 12px; background: #c3cfc9; margin-right: 6px"></span>În lucru</span>
-</div>
-<p style="margin: 12px 0 0; font-size: 13px; color: #4b5a55">Structura și numele conducătorilor: din actele publice din 2026 (HG privind organizarea Ministerului Mediului, ordinul AM nr. 330, organigrama IPM, rapoartele IPM). Lista secretarilor de stat de pe site-ul ministerului nu e actualizată, așa că locurile lor rămân de completat. Toate profilurile sunt deocamdată „În lucru”: nicio persoană nu are încă vreo constatare.</p>
-</section>
-
-</div>
-</template>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":4050}}'>
-class Component extends DCLogic {
-renderVals() {
-const G = '#c3cfc9', P = 'profil-ministru.html', I = 'profil-inspector.html';
-const n = (rol, nume, href) => ({ rol, nume: nume || '[de completat]', c: G, href: href || P, w: '214px' });
-const s = (rol) => ({ rol, nume: '[de completat]', c: G, href: I, w: '150px' });
-const lvl = (titlu, noduri) => ({ titlu, noduri, align: 'flex-start' });
-const ipm = ['Anenii Noi','Bălți','Basarabeasca','Briceni','Cahul','Călărași','Cantemir','Căușeni','Chișinău','Cimișlia','Criuleni','Dondușeni','Drochia','Dubăsari','Edineț','Fălești','Florești','Glodeni','Hîncești','Ialoveni','Leova','Nisporeni','Ocnița','Orhei','Rezina','Rîșcani','Sîngerei','Soroca','Strășeni','Șoldănești','Ștefan Vodă','Taraclia','Telenești','Ungheni','UTA Găgăuzia'];
-return {
-inst: [
-{ id: 'mm', nume: 'Ministerul Mediului', rol: 'Face politica · structura din anexa 2 la HG privind organizarea ministerului (aprilie 2026)', nivele: [
-lvl('Conducere', [n('Ministru', 'Gheorghe Hajder'), n('Cabinetul ministrului')]),
-lvl('Secretari de stat și secretariat general', [n('Secretar de stat'), n('Secretar de stat'), n('Secretar de stat'), n('Secretar de stat'), n('Secretar general'), n('Secretar general adjunct')]),
-lvl('Direcții de politici', [n('Direcția coordonare politici publice și integrare europeană'), n('Direcția politici conservarea naturii și biosecuritate'), n('Direcția politici protecția aerului atmosferic'), n('Direcția politici schimbări climatice și bugetare verde'), n('Direcția politici de prevenire a poluării'), n('Direcția politici management integrat resurse de apă'), n('Direcția politici deșeuri și situri contaminate'), n('Direcția politici substanțe chimice'), n('Direcția asistență externă și relații internaționale'), n('Direcția financiar-administrativă')]),
-lvl('Secții și servicii', [s('Statistica de mediu'), s('Politici forestiere'), s('Politici cinegetice'), s('Riscuri de dezastre naturale'), s('Economie circulară'), s('Sol și subsol'), s('Audit intern'), s('Comunicare cu mass-media'), s('Secția juridică'), s('Resurse umane'), s('Investiții capitale'), s('Patrimoniu și fond funciar')]),
-lvl('În subordine și fondate de minister', [n('Autoritate subordonată', 'Agenția de Mediu', '#am'), n('Autoritate subordonată', 'Inspectoratul pentru Protecția Mediului', '#ipm'), n('Autoritate subordonată', 'Agenția „Moldsilva”'), n('Autoritate subordonată', 'Agenția Națională de Reglementare a Activităților Nucleare și Radiologice'), n('Instituție publică', 'Administrația Națională „Apele Moldovei”'), n('Instituție publică', 'Autoritatea de Meteorologie și Monitoring de Mediu'), n('Instituție publică', 'Oficiul Național de Implementare a Proiectelor în Domeniul Mediului')])
-]},
-{ id: 'am', nume: 'Agenția de Mediu', rol: 'Autorizează și aprobă rapoarte · organigrama aprobată prin ordinul directorului nr. 330 din 2026', nivele: [
-lvl('Conducere', [n('Director', 'Nicu Belitei'), n('Director adjunct'), n('Director adjunct'), n('Director adjunct')]),
-lvl('Direcții de specialitate', [n('Direcția planificare și implementare politici de mediu'), n('Direcția autorizații de mediu'), n('Direcția evaluare de mediu'), n('Direcția managementul deșeurilor și economie circulară'), n('Direcția substanțe chimice'), n('Direcția managementul resurselor de apă'), n('Direcția protecția naturii, biodiversitate și biosecuritate'), n('Direcția schimbări climatice'), n('Direcția statistici și raportare de mediu')]),
-lvl('Geologie (preluată în 2026)', [n('Direcția generală geologie și resurse minerale'), n('Direcția geologică'), n('Direcția reglementarea folosirii subsolului'), s('Informații privind subsolul')]),
-lvl('Secții și servicii', [s('Evaluarea riscurilor de mediu'), s('Aer și zgomot'), s('Secția cinegetică'), s('Secția juridică'), s('Integritate și securitate'), s('Front office și help desk'), s('Resurse umane'), s('Financiar-administrativă'), s('Managementul documentelor'), s('Tehnologia informației'), s('Comunicare cu mass-media'), s('Formare profesională')]),
-lvl('Teritorial', [n('Direcția teritorială Nord'), n('Direcția teritorială Sud')])
-]},
-{ id: 'ipm', nume: 'Inspectoratul pentru Protecția Mediului', rol: 'Controlează și sancționează · organigrama IPM 2026', nivele: [
-lvl('Conducere', [n('Șef Inspectorat', 'Dorin Poverjuc'), n('Șef adjunct', 'Vasile Melnic'), n('Șef adjunct'), n('Consiliul de soluționare a disputelor')]),
-lvl('Direcții de control', [n('Direcția control gestionare deșeuri și substanțe chimice'), n('Direcția control resurse de apă și aer atmosferic'), n('Direcția control fond forestier, arii protejate, spații verzi'), n('Direcția control resurse cinegetice și piscicole'), n('Secția control geologic și resurse funciare'), n('Direcția metodologie, evaluarea riscurilor, planificarea controalelor'), n('Centrul operațional de reacție la incidente de mediu')]),
-lvl('Suport', [s('Direcția juridică'), s('Finanțe și logistică'), s('Buget și contabilitate'), s('Resurse umane'), s('Securitate internă'), s('Plăți și taxe pentru poluare'), s('Sinteze și relații cu publicul'), s('Tehnologia informației'), s('Managementul documentelor')]),
-lvl('Direcții regionale', [n('Direcția Nord'), n('Direcția Centru'), n('Direcția Sud')]),
-lvl('Inspecții teritoriale (' + ipm.length + ')', ipm.map(r => ({ rol: 'Șef inspecție', nume: 'IPM ' + r, c: G, href: I, w: '150px' })))
-]}
-]
-};
-}
-}
-</script>
+<body id="sus">
+<a class="sari" href="#continut">Sari la conținut</a>
+<div class="banda"><b>Prototip.</b> Structura instituțiilor e reală; niciun profil real nu e publicat.</div>
+<nav class="bara" aria-label="Meniul principal"><div>
+<a class="logo" href="index.html"><img src="img/semn.svg" alt="" width="20" height="24">Dosarele Verzi</a>
+<div class="lat"><a href="organigrama.html" aria-current="page">Organigrama</a><a href="dosar-exemplu.html">Dosar exemplu</a><a href="profil-ministru.html">Șabloane</a><a href="cum-lucram.html">Cum lucrăm</a></div>
+<details class="meniu"><summary>Meniu</summary><div><a href="organigrama.html">Organigrama</a><a href="dosar-exemplu.html">Dosar exemplu</a><a href="profil-ministru.html">Șabloane</a><a href="cum-lucram.html">Cum lucrăm</a></div></details>
+</div></nav>
+<header class="antet"><div><h1>Cine decide, cine autorizează, cine controlează</h1><p class="lead">Structura din actele publice din 2026. Numele apar doar unde sunt publicate oficial. Niciun profil real nu e publicat, deci căsuțele nu spun nimic despre persoane.</p></div></header>
+<main class="pag" id="continut"><section id="mm"><h2>Ministerul Mediului</h2><p class="sub">Face politica · structura din anexa 2 la HG privind organizarea ministerului (aprilie 2026)</p><div class="niv"><p>Conducere</p><div class="org"><div><small>Ministru</small><b>Gheorghe Hajder</b></div><div>Cabinetul ministrului</div></div></div><div class="niv"><p>Secretari de stat și secretariat general</p><div class="org"><div>Secretar de stat</div><div>Secretar de stat</div><div>Secretar de stat</div><div>Secretar de stat</div><div>Secretar general</div><div>Secretar general adjunct</div></div></div><div class="niv"><p>Direcții de politici</p><div class="org"><div>Direcția coordonare politici publice și integrare europeană</div><div>Direcția politici conservarea naturii și biosecuritate</div><div>Direcția politici protecția aerului atmosferic</div><div>Direcția politici schimbări climatice și bugetare verde</div><div>Direcția politici de prevenire a poluării</div><div>Direcția politici management integrat resurse de apă</div><div>Direcția politici deșeuri și situri contaminate</div><div>Direcția politici substanțe chimice</div><div>Direcția asistență externă și relații internaționale</div><div>Direcția financiar-administrativă</div></div></div><div class="niv"><p>Secții și servicii</p><div class="org mic"><div>Statistica de mediu</div><div>Politici forestiere</div><div>Politici cinegetice</div><div>Riscuri de dezastre naturale</div><div>Economie circulară</div><div>Sol și subsol</div><div>Audit intern</div><div>Comunicare cu mass-media</div><div>Secția juridică</div><div>Resurse umane</div><div>Investiții capitale</div><div>Patrimoniu și fond funciar</div></div></div><div class="niv"><p>În subordine și fondate de minister</p><div class="org"><a href="#am"><small>Autoritate subordonată</small>Agenția de Mediu</a><a href="#ipm"><small>Autoritate subordonată</small>Inspectoratul pentru Protecția Mediului</a><div><small>Autoritate subordonată</small><b>Agenția „Moldsilva”</b></div><div><small>Autoritate subordonată</small><b>Agenția Națională de Reglementare a Activităților Nucleare și Radiologice</b></div><div><small>Instituție publică</small><b>Administrația Națională „Apele Moldovei”</b></div><div><small>Instituție publică</small><b>Autoritatea de Meteorologie și Monitoring de Mediu</b></div><div><small>Instituție publică</small><b>Oficiul Național de Implementare a Proiectelor în Domeniul Mediului</b></div></div></div></section><section id="am"><h2>Agenția de Mediu</h2><p class="sub">Autorizează și aprobă rapoarte · organigrama aprobată prin ordinul directorului nr. 330 din 2026</p><div class="niv"><p>Conducere</p><div class="org"><div><small>Director</small><b>Nicu Belitei</b></div><div>Director adjunct</div><div>Director adjunct</div><div>Director adjunct</div></div></div><div class="niv"><p>Direcții de specialitate</p><div class="org"><div>Direcția planificare și implementare politici de mediu</div><div>Direcția autorizații de mediu</div><div>Direcția evaluare de mediu</div><div>Direcția managementul deșeurilor și economie circulară</div><div>Direcția substanțe chimice</div><div>Direcția managementul resurselor de apă</div><div>Direcția protecția naturii, biodiversitate și biosecuritate</div><div>Direcția schimbări climatice</div><div>Direcția statistici și raportare de mediu</div></div></div><div class="niv"><p>Geologie (preluată în 2026)</p><div class="org"><div>Direcția generală geologie și resurse minerale</div><div>Direcția geologică</div><div>Direcția reglementarea folosirii subsolului</div><div>Informații privind subsolul</div></div></div><div class="niv"><p>Secții și servicii</p><div class="org mic"><div>Evaluarea riscurilor de mediu</div><div>Aer și zgomot</div><div>Secția cinegetică</div><div>Secția juridică</div><div>Integritate și securitate</div><div>Front office și help desk</div><div>Resurse umane</div><div>Financiar-administrativă</div><div>Managementul documentelor</div><div>Tehnologia informației</div><div>Comunicare cu mass-media</div><div>Formare profesională</div></div></div><div class="niv"><p>Teritorial</p><div class="org"><div>Direcția teritorială Nord</div><div>Direcția teritorială Sud</div></div></div></section><section id="ipm"><h2>Inspectoratul pentru Protecția Mediului</h2><p class="sub">Controlează și sancționează · organigrama IPM 2026</p><div class="niv"><p>Conducere</p><div class="org"><div><small>Șef Inspectorat</small><b>Dorin Poverjuc</b></div><div><small>Șef adjunct</small><b>Vasile Melnic</b></div><div>Șef adjunct</div><div>Consiliul de soluționare a disputelor</div></div></div><div class="niv"><p>Direcții de control</p><div class="org"><div>Direcția control gestionare deșeuri și substanțe chimice</div><div>Direcția control resurse de apă și aer atmosferic</div><div>Direcția control fond forestier, arii protejate, spații verzi</div><div>Direcția control resurse cinegetice și piscicole</div><div>Secția control geologic și resurse funciare</div><div>Direcția metodologie, evaluarea riscurilor, planificarea controalelor</div><div>Centrul operațional de reacție la incidente de mediu</div></div></div><div class="niv"><p>Suport</p><div class="org mic"><div>Direcția juridică</div><div>Finanțe și logistică</div><div>Buget și contabilitate</div><div>Resurse umane</div><div>Securitate internă</div><div>Plăți și taxe pentru poluare</div><div>Sinteze și relații cu publicul</div><div>Tehnologia informației</div><div>Managementul documentelor</div></div></div><div class="niv"><p>Direcții regionale</p><div class="org"><div>Direcția Nord</div><div>Direcția Centru</div><div>Direcția Sud</div></div></div><div class="niv"><p>Inspecții teritoriale (35)</p><div class="org mic"><div>Anenii Noi</div><div>Bălți</div><div>Basarabeasca</div><div>Briceni</div><div>Cahul</div><div>Călărași</div><div>Cantemir</div><div>Căușeni</div><div>Chișinău</div><div>Cimișlia</div><div>Criuleni</div><div>Dondușeni</div><div>Drochia</div><div>Dubăsari</div><div>Edineț</div><div>Fălești</div><div>Florești</div><div>Glodeni</div><div>Hîncești</div><div>Ialoveni</div><div>Leova</div><div>Nisporeni</div><div>Ocnița</div><div>Orhei</div><div>Rezina</div><div>Rîșcani</div><div>Sîngerei</div><div>Soroca</div><div>Strășeni</div><div>Șoldănești</div><div>Ștefan Vodă</div><div>Taraclia</div><div>Telenești</div><div>Ungheni</div><div>UTA Găgăuzia</div></div></div></section><p class="nota">Surse: HG privind organizarea Ministerului Mediului, ordinul AM nr. 330/2026, organigrama și rapoartele IPM. Lista secretarilor de stat de pe site-ul ministerului nu era actualizată, așa că locurile lor rămân fără nume.</p></main><footer class="subsol"><p><b>Dosarele Verzi</b> · prototip, actualizat la 18.12.2026. Publicăm doar ce se sprijină pe documente. Legalitatea unei averi sau a unui conflict de interese o constată ANI și instanțele, nu noi.</p>
+<p><a href="cum-lucram.html">Cum lucrăm</a> · <a href="cum-lucram.html#interese">Interese și recuzare</a> · <a href="cum-lucram.html#corectii">Corecții</a> · <a href="cum-lucram.html#date">Date personale</a> · <a href="trimite.html">Contribuții</a> · <a href="https://github.com/victorcazac/dosarele-verzi">Codul</a></p></footer>
 </body>
 </html>
